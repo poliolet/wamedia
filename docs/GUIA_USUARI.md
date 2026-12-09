@@ -2,11 +2,17 @@
 
 **Conserva els records importants de WhatsApp, evita còpies exactes repetides i comprova on els has guardat.**
 
-Guia de la versió **0.15**, revisada el 9 de desembre de 2026. Els noms en negreta són controls de l’app. Les il·lustracions són esquemes explicatius, no captures d’una biblioteca personal ni resultats d’una execució.
+Guia de la versió **0.17**, revisada el 9 de desembre de 2026. Els noms en negreta són controls de l’app. Les il·lustracions són esquemes explicatius, no captures d’una biblioteca personal ni resultats d’una execució.
 
 Wamedia prepara la conservació dels fitxers abans d’alliberar espai a l’iPhone. **Encara no esborra res de WhatsApp.** L’última etapa, la neteja al telèfon, és manual i requereix comprovar primer les còpies i les incidències.
 
 ![Recorregut: extraure, comparar, triar i guardar amb verificació. La neteja a WhatsApp és posterior i manual.](images/recorregut.svg)
+
+## Idioma de l’app
+
+Prem el botó del **globus** o **Wamedia → Idioma / Language…** (⌘,) i tria **Idioma del sistema**, **Català**, **Español** o **English**. Es recorda l’elecció i la finestra s’actualitza en aplicar-la. Acaba o pausa les operacions i tanca els visors abans de canviar-lo. Les decisions, els grups, les cues i els comprovants es mantenen. Les tecles C/N/D no canvien.
+
+Els informes també tenen selector d’idioma. Les dades tècniques i els continguts originals no es tradueixen ni es reescriuen. Els diàlegs de macOS poden seguir l’idioma del sistema. [Guia en castellà](GUIA_USUARIO_ES.md) · [English guide](USER_GUIDE_EN.md).
 
 ## Índex
 

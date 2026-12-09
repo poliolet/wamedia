@@ -2,7 +2,7 @@
 
 For everyday use, start with the **[complete user manual in Catalan](../docs/GUIA_USUARI.md)**. This file covers the native architecture, developer build and technical boundaries.
 
-The AppKit app connects the existing confined Python extraction worker and the shared PhotoKit comparison engine. Normal use requires no Terminal or operator. A [standalone 0.16 candidate](../docs/PORTABLE_BUILD.md) can include its own Python runtime; it is not yet a signed/notarized public release.
+The AppKit app connects the existing confined Python extraction worker and the shared PhotoKit comparison engine. Normal use requires no Terminal or operator. A [standalone 0.17 candidate](../docs/PORTABLE_BUILD.md) can include its own Python runtime; it is not yet a signed/notarized public release.
 
 ## Primary Photos workflow
 
@@ -82,7 +82,7 @@ Preservation-specific invented checks:
 
 ```sh
 python3 -B -m unittest discover -s tests -p 'test_preservation.py' -v
-xcrun swiftc -swift-version 5 -module-cache-path /private/tmp/wamedia-test-cache preview/photos/PhotosCore.swift macos/Gallery.swift macos/PhotoSaving.swift tests/PhotoSavingTests.swift -o /private/tmp/wamedia-photo-saving-tests
+xcrun swiftc macos/Localization.swift -swift-version 5 -module-cache-path /private/tmp/wamedia-test-cache preview/photos/PhotosCore.swift macos/Gallery.swift macos/PhotoSaving.swift tests/PhotoSavingTests.swift -o /private/tmp/wamedia-photo-saving-tests
 /private/tmp/wamedia-photo-saving-tests
 ```
 
@@ -136,3 +136,8 @@ Confirmation and separation advance automatically after a successful save, inclu
 ### User-selected group variant (0.12)
 
 Clicking a group thumbnail stages the starred representative; **Confirmar aquesta versió · Següent** persists it atomically with confirmation and queue-tail collapse. Pixel resolution remains the initial default, not an override of a human choice. Retention marks/conflicts remain separate. Existing groups can be changed; rescans preserve confirmed choices. Joining groups explicitly starts with the current group's chosen variant and allows another click in the combined preview. No selection, receipt, source file or installed app is changed by building this version. No schema migration is required. See the [user instructions](../docs/GUIA_USUARI.md#duplicats).
+
+
+## Language selection (0.17)
+
+The globe button and Wamedia → Idioma / Language… offer System/Català/Español/English. Selection persists; an idle main window is rebuilt using the same stored decisions and receipts. See [language documentation and tests](../docs/LOCALIZATION.md), [English guide](../docs/USER_GUIDE_EN.md) and [Spanish guide](../docs/GUIA_USUARIO_ES.md). No data migration is needed.

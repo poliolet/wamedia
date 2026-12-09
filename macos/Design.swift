@@ -8,7 +8,7 @@ func formatted(_ value: Any?) -> String {
     guard let value = value else { return "0" }
     let number: NSNumber
     if let n = value as? NSNumber { number = n } else if let s = value as? String, let i = Int(s) { number = NSNumber(value:i) } else { return "\(value)" }
-    let formatter = NumberFormatter(); formatter.numberStyle = .decimal; formatter.locale = Locale(identifier:"ca_ES")
+    let formatter = NumberFormatter(); formatter.numberStyle = .decimal; formatter.locale = L10n.locale
     return formatter.string(from:number) ?? number.stringValue
 }
 
@@ -41,22 +41,22 @@ final class Sidebar: NSObject, NSTableViewDataSource, NSTableViewDelegate {
     enum Row { case header(String); case item(id: String, title: String, symbol: String, tint: NSColor?) }
     // Filter ids are the indices of AppController.filter, so saved behaviour is unchanged.
     let rows: [Row] = [
-        .header("Conservar a Fotos"),
-        .item(id:"4",title:"1. Triar fotos",symbol:"photo.on.rectangle",tint:wamediaJade),
-        .item(id:"3",title:"2. Revisar selecció",symbol:"bookmark",tint:wamediaAmber),
-        .header("Revisió personal"),
-        .item(id:"6",title:"Pendents de revisar",symbol:"circle",tint:nil),
-        .item(id:"7",title:"Dubte",symbol:"questionmark.circle",tint:.systemOrange),
-        .item(id:"8",title:"No conservar",symbol:"minus.circle",tint:.systemGray),
-        .header("Biblioteca"),
-        .item(id:"0",title:"Ja són a Fotos",symbol:"checkmark.circle",tint:.systemGreen),
-        .item(id:"1",title:"Pendents de comprovar",symbol:"icloud",tint:.systemGray),
-        .item(id:"2",title:"Tots",symbol:"square.grid.2x2",tint:nil),
-        .item(id:"5",title:"Sense coincidència trobada",symbol:"plus.circle",tint:.systemBlue),
-        .item(id:"9",title:"Suggeriments d’IA",symbol:"sparkles",tint:.systemPurple),
-        .header("Arxiu"),
-        .item(id:"extract",title:"Extraure de WhatsApp",symbol:"tray.and.arrow.down",tint:nil)]
-    static let titles: [Int:String] = [9:"Suggeriments d’IA · revisa abans de decidir",6:"Pendents de revisar",7:"Dubte",8:"No conservar — no s’esborra res",2:"Tots",5:"Sense coincidència trobada",0:"Ja són a Fotos",1:"Pendents de comprovar",4:"Tria què vols conservar",3:"Revisa la teua selecció"]
+        .header(L("Conservar a Fotos")),
+        .item(id:"4",title:L("1. Triar fotos"),symbol:"photo.on.rectangle",tint:wamediaJade),
+        .item(id:"3",title:L("2. Revisar selecció"),symbol:"bookmark",tint:wamediaAmber),
+        .header(L("Revisió personal")),
+        .item(id:"6",title:L("Pendents de revisar"),symbol:"circle",tint:nil),
+        .item(id:"7",title:L("Dubte"),symbol:"questionmark.circle",tint:.systemOrange),
+        .item(id:"8",title:L("No conservar"),symbol:"minus.circle",tint:.systemGray),
+        .header(L("Biblioteca")),
+        .item(id:"0",title:L("Ja són a Fotos"),symbol:"checkmark.circle",tint:.systemGreen),
+        .item(id:"1",title:L("Pendents de comprovar"),symbol:"icloud",tint:.systemGray),
+        .item(id:"2",title:L("Tots"),symbol:"square.grid.2x2",tint:nil),
+        .item(id:"5",title:L("Sense coincidència trobada"),symbol:"plus.circle",tint:.systemBlue),
+        .item(id:"9",title:L("Suggeriments d’IA"),symbol:"sparkles",tint:.systemPurple),
+        .header(L("Arxiu")),
+        .item(id:"extract",title:L("Extraure de WhatsApp"),symbol:"tray.and.arrow.down",tint:nil)]
+    static var titles: [Int:String] { [9:L("Suggeriments d’IA · revisa abans de decidir"),6:L("Pendents de revisar"),7:L("Dubte"),8:L("No conservar — no s’esborra res"),2:L("Tots"),5:L("Sense coincidència trobada"),0:L("Ja són a Fotos"),1:L("Pendents de comprovar"),4:L("Tria què vols conservar"),3:L("Revisa la teua selecció")] }
     let table = NSTableView()
     let scroll = NSScrollView()
     var counts: [String:String] = [:]
@@ -116,14 +116,14 @@ final class Inspector: NSObject {
     let view = NSView()
     let preview = FillImageView()
     let title = NSTextField(labelWithString:"")
-    let origin = secondary(NSTextField(labelWithString:"Rebuda per WhatsApp"))
+    let origin = secondary(NSTextField(labelWithString:L("Rebuda per WhatsApp")))
     let pillIcon = NSImageView()
     let pillText = NSTextField(labelWithString:"")
     let pill = roundedBox(fill:.clear,radius:11)
     let grid = NSGridView(numberOfColumns:2,rows:0)
     let keepSwitch = NSSwitch()
     let details = NSStackView()
-    let empty = secondary(NSTextField(wrappingLabelWithString:"Selecciona una foto o un vídeo per veure’n els detalls. Doble clic per obrir-lo."),size:13)
+    let empty = secondary(NSTextField(wrappingLabelWithString:L("Selecciona una foto o un vídeo per veure’n els detalls. Doble clic per obrir-lo.")),size:13)
     var onKeep: ((Bool) -> Void)?
     private var request: QLThumbnailGenerator.Request?
     private var shownPath: String?
@@ -138,7 +138,7 @@ final class Inspector: NSObject {
         grid.rowSpacing = 5; grid.columnSpacing = 12
         keepSwitch.target = self; keepSwitch.action = #selector(keepChanged)
         let keepBox = roundedBox(fill:wamediaAmber.withAlphaComponent(0.16),radius:8)
-        let keepLabel = NSTextField(labelWithString:"Conservar"); keepLabel.font = .systemFont(ofSize:13,weight:.semibold)
+        let keepLabel = NSTextField(labelWithString:L("Conservar")); keepLabel.font = .systemFont(ofSize:13,weight:.semibold)
         let keepIcon = NSImageView(image:symbol("bookmark.fill",size:12,color:wamediaAmber) ?? NSImage())
         let spacer = NSView(); spacer.setContentHuggingPriority(.init(1),for:.horizontal)
         let keepRow = NSStackView(views:[keepIcon,keepLabel,spacer,keepSwitch]); keepRow.spacing = 6
@@ -160,25 +160,25 @@ final class Inspector: NSObject {
         keepSwitch.isEnabled = editable
         guard let row = row else { replaceInspectorFacts(in:grid,with:[]); cancel(); shownPath = nil; return }
         let kind = row["kind"] as? String ?? ""; let video = ["mp4","mov"].contains(kind)
-        title.stringValue = row["display_name"] as? String ?? (video ? "Vídeo" : "Foto")
+        title.stringValue = row["display_name"] as? String ?? (video ? L("Vídeo") : L("Foto"))
         let state = mediaStatus(row)
         pillIcon.image = statusSymbol(state,size:12);pillText.stringValue = state.text; pillText.textColor = state.color
         pill.fillColor = state.color.withAlphaComponent(0.14)
         keepSwitch.state = row["keep"] as? Bool == true ? .on : .off
         let size = (row["size"] as? NSNumber)?.int64Value ?? 0
-        var facts: [(String,String)] = [("Tipus",(video ? "Vídeo " : "Foto ")+kind.uppercased()),("Mida",ByteCountFormatter.string(fromByteCount:size,countStyle:.file)),("A l’arxiu",url == nil ? "No disponible" : "Verificada")]
-        if let group=row["duplicate"] as? [String:Any] { facts.append(("Duplicats", "\(group["count"] ?? 1) còpies · millor resolució"));if group["conflict"] as? Bool == true { facts.append(("Decisions", "Conflicte: revisa el grup")) } }
+        var facts: [(String,String)] = [(L("Tipus"),(video ? L("Vídeo ") : L("Foto "))+kind.uppercased()),(L("Mida"),localizedBytes(size)),(L("A l’arxiu"),url == nil ? L("No disponible") : L("Verificada"))]
+        if let group=row["duplicate"] as? [String:Any] { facts.append((L("Duplicats"), L("{0} còpies · millor resolució", group["count"] ?? 1)));if group["conflict"] as? Bool == true { facts.append((L("Decisions"), L("Conflicte: revisa el grup"))) } }
         let names = (row["photos"] as? [[String:Any]] ?? []).compactMap { $0["filename"] as? String }
-        if !names.isEmpty { facts.append(("A Fotos com a",names.prefix(2).joined(separator:", ")+(names.count > 2 ? "…" : ""))) }
-        let decisions = ["pending":"Pendent", "keep":"Conservar", "reject":"No conservar", "doubt":"Dubte"]
-        if let date = row["photos_verified_at"] as? String, !date.isEmpty { facts.append(("Còpia a Fotos", "Verificada: "+date)) }
-        else if let state = row["photos_receipt_state"] as? String, state != "none" { facts.append(("Guardat a Fotos", "Pendent de reconciliar")) }
-        facts.append(("Revisió",decisions[row["decision"] as? String ?? "pending"] ?? "Pendent"))
-        if let proof = row["folder_proof"] as? [String:Any], let date = proof["verified_at"] as? String { facts.append(("Còpia en carpeta", "Verificada: "+date)) }
-        if let ai = row["ai"] as? [String:Any], let state = ai["state"] as? String, state != "complete" { facts.append(("IA", state == "error" ? "Error: continua pendent" : "Sense analitzar: format no compatible")) }
+        if !names.isEmpty { facts.append((L("A Fotos com a"),names.prefix(2).joined(separator:", ")+(names.count > 2 ? "…" : ""))) }
+        let decisions = ["pending":L("Pendent"), "keep":L("Conservar"), "reject":L("No conservar"), "doubt":L("Dubte")]
+        if let date = row["photos_verified_at"] as? String, !date.isEmpty { facts.append((L("Còpia a Fotos"), L("Verificada: ")+date)) }
+        else if let state = row["photos_receipt_state"] as? String, state != "none" { facts.append((L("Guardat a Fotos"), L("Pendent de reconciliar"))) }
+        facts.append((L("Revisió"),decisions[row["decision"] as? String ?? "pending"] ?? L("Pendent")))
+        if let proof = row["folder_proof"] as? [String:Any], let date = proof["verified_at"] as? String { facts.append((L("Còpia en carpeta"), L("Verificada: ")+date)) }
+        if let ai = row["ai"] as? [String:Any], let state = ai["state"] as? String, state != "complete" { facts.append((L("IA"), state == "error" ? L("Error: continua pendent") : L("Sense analitzar: format no compatible"))) }
         if let ai = row["ai"] as? [String:Any], let prediction = ai["prediction"] as? [String:Any] {
-            facts.append(("IA experimental", (prediction["types"] as? [String] ?? []).joined(separator:", ")))
-            facts.append(("Motiu suggerit", prediction["reason"] as? String ?? ""))
+            facts.append((L("IA experimental"), (prediction["types"] as? [String] ?? []).map { L("ai."+$0) }.joined(separator:", ")))
+            facts.append((L("Motiu suggerit"), prediction["reason"] as? String ?? ""))
         }
         replaceInspectorFacts(in:grid,with:facts)
         guard url?.path != shownPath else { return }
@@ -240,16 +240,16 @@ final class StepCard: NSBox {
 // MARK: Window assembly
 
 extension NSToolbarItem.Identifier {
-    static let archive = Self("archive"), refresh = Self("refresh"), folder = Self("folder"), search = Self("search"), compare = Self("compare")
+    static let archive = Self("archive"), refresh = Self("refresh"), folder = Self("folder"), search = Self("search"), compare = Self("compare"), language = Self("language")
 }
 
 extension AppController: NSToolbarDelegate {
     func toolbarDefaultItemIdentifiers(_ toolbar: NSToolbar) -> [NSToolbarItem.Identifier] {
-        [.sidebarTrackingSeparator,.archive,.refresh,.folder,.flexibleSpace,.search,.compare]
+        [.sidebarTrackingSeparator,.archive,.refresh,.folder,.flexibleSpace,.search,.compare,.language]
     }
     func toolbarAllowedItemIdentifiers(_ toolbar: NSToolbar) -> [NSToolbarItem.Identifier] { toolbarDefaultItemIdentifiers(toolbar) }
     func toolbar(_ toolbar: NSToolbar, itemForItemIdentifier id: NSToolbarItem.Identifier, willBeInsertedIntoToolbar flag: Bool) -> NSToolbarItem? {
-        let views: [NSToolbarItem.Identifier:(NSView,String)] = [.archive:(archivePicker,"Arxiu"),.refresh:(refreshButton,"Actualitzar"),.folder:(finderButton,"Carpeta d’arxiu"),.search:(search,"Cerca"),.compare:(compareButton,"Comparar amb Fotos")]
+        let views: [NSToolbarItem.Identifier:(NSView,String)] = [.archive:(archivePicker,L("Arxiu")),.refresh:(refreshButton,L("Actualitzar")),.folder:(finderButton,L("Carpeta d’arxiu")),.search:(search,L("Cerca")),.compare:(compareButton,L("Comparar amb Fotos")),.language:(languageButton,L("Idioma de l’app"))]
         guard let (view,label) = views[id] else { return nil }
         let item = NSToolbarItem(itemIdentifier:id); item.view = view; item.label = label; item.paletteLabel = label; item.toolTip = label
         return item
@@ -262,7 +262,7 @@ extension AppController: NSToolbarDelegate {
     }
 
     func assembleWindow() {
-        toolbarButton(refreshButton,symbolName:"arrow.clockwise"); toolbarButton(finderButton,symbolName:"folder")
+        toolbarButton(languageButton,symbolName:"globe"); toolbarButton(refreshButton,symbolName:"arrow.clockwise"); toolbarButton(finderButton,symbolName:"folder")
         compareButton.bezelColor = wamediaJade; compareButton.image = symbol("photo.on.rectangle.angled",size:12,color:.white); compareButton.imagePosition = .imageLeading
         compareButton.contentTintColor = .white
         savePhotosButton.bezelColor = wamediaAmber
@@ -312,7 +312,7 @@ extension AppController: NSToolbarDelegate {
     }
 
     func makeHistoryView() -> NSView {
-        let heading = NSTextField(labelWithString:"Comparació guardada"); heading.font = .systemFont(ofSize:11,weight:.semibold); heading.textColor = .secondaryLabelColor
+        let heading = NSTextField(labelWithString:L("Comparació guardada")); heading.font = .systemFont(ofSize:11,weight:.semibold); heading.textColor = .secondaryLabelColor
         reportPicker.controlSize = .small; reportButton.controlSize = .small; receiptsButton.controlSize = .small
         let separator = NSBox(); separator.boxType = .separator
         let stack = NSStackView(views:[separator,heading,reportPicker,row([reportButton,receiptsButton])]); stack.orientation = .vertical; stack.alignment = .leading; stack.spacing = 8
@@ -352,19 +352,19 @@ extension AppController: NSToolbarDelegate {
     }
 
     func makeExtractionView() -> NSView {
-        let heading = NSTextField(labelWithString:"Extraure de WhatsApp"); heading.font = .systemFont(ofSize:22,weight:.bold)
+        let heading = NSTextField(labelWithString:L("Extraure de WhatsApp")); heading.font = .systemFont(ofSize:22,weight:.bold)
         let lock = NSImageView(image:symbol("lock.fill",size:11,weight:.regular,color:.secondaryLabelColor) ?? NSImage())
-        let privacy = row([lock,secondary(NSTextField(labelWithString:"Tot passa en aquest Mac. La contrasenya no es guarda i no s’esborra res de WhatsApp."))]); privacy.spacing = 6
+        let privacy = row([lock,secondary(NSTextField(labelWithString:L("Tot passa en aquest Mac. La contrasenya no es guarda i no s’esborra res de WhatsApp.")))]); privacy.spacing = 6
         _ = secondary(counts,size:13)
         sourceLabel.font = .systemFont(ofSize:12); sourceLabel.textColor = .secondaryLabelColor
         planText.font = .systemFont(ofSize:12)
         steps = [
-            StepCard(1,title:"Còpia de l’iPhone",detail:"Tria una còpia xifrada de Finder acabada: la carpeta que conté Manifest.db.",controls:[chooseButton,sourceLabel]),
-            StepCard(2,title:"Llegir la còpia",detail:"Es desxifren temporalment l’índex i la base de WhatsApp per trobar els adjunts. No s’exporten missatges. Si reprens, els fitxers verificats es rellegeixen però no es tornen a copiar.",controls:[row([password,inventoryButton])]),
-            StepCard(3,title:"Què vols exportar?",detail:"Tria tots els pendents o un lot. Veuràs quants fitxers i quant espai abans de confirmar.",controls:[row([mode,planButton]),planText]),
-            StepCard(4,title:"Exportar i verificar",detail:"Cada fitxer es copia i es verifica. Pots pausar quan vulguis: el que ja està verificat es conserva.",controls:[exportButton,autoCompare])]
+            StepCard(1,title:L("Còpia de l’iPhone"),detail:L("Tria una còpia xifrada de Finder acabada: la carpeta que conté Manifest.db."),controls:[chooseButton,sourceLabel]),
+            StepCard(2,title:L("Llegir la còpia"),detail:L("Es desxifren temporalment l’índex i la base de WhatsApp per trobar els adjunts. No s’exporten missatges. Si reprens, els fitxers verificats es rellegeixen però no es tornen a copiar."),controls:[row([password,inventoryButton])]),
+            StepCard(3,title:L("Què vols exportar?"),detail:L("Tria tots els pendents o un lot. Veuràs quants fitxers i quant espai abans de confirmar."),controls:[row([mode,planButton]),planText]),
+            StepCard(4,title:L("Exportar i verificar"),detail:L("Cada fitxer es copia i es verifica. Pots pausar quan vulguis: el que ja està verificat es conserva."),controls:[exportButton,autoCompare])]
         exportButton.bezelColor = wamediaJade; planButton.bezelColor = wamediaJade; inventoryButton.bezelColor = wamediaJade
-        let foot = secondary(NSTextField(wrappingLabelWithString:"Fotos, vídeos i GIF de fins a 8 GiB. Les absències i exclusions queden indicades. Una còpia verificada encara no és una segona còpia independent."),size:11)
+        let foot = secondary(NSTextField(wrappingLabelWithString:L("Fotos, vídeos i GIF de fins a 8 GiB. Les absències i exclusions queden indicades. Una còpia verificada encara no és una segona còpia independent.")),size:11)
         let stack = NSStackView(views:[heading,privacy,counts]+steps+[foot]); stack.orientation = .vertical; stack.alignment = .leading; stack.spacing = 12
         stack.setCustomSpacing(4,after:heading); stack.setCustomSpacing(18,after:counts)
         for v in [counts,foot] as [NSView] + steps { v.widthAnchor.constraint(equalTo:stack.widthAnchor).isActive = true }
@@ -384,15 +384,15 @@ extension AppController: NSToolbarDelegate {
         reviewSelectionButton.isEnabled = !busy && chosen > 0
         let index = filter.indexOfSelectedItem
         if comparisonFolder == nil {
-            flowHint.stringValue = "Comença amb «Comparar amb Fotos». Després podràs triar els fitxers sense còpia exacta."
+            flowHint.stringValue = L("Comença amb «Comparar amb Fotos». Després podràs triar els fitxers sense còpia exacta.")
         } else if index == 3 {
-            flowHint.stringValue = "Desmarca el que no vulgues guardar. «Guardar a Fotos» revisarà duplicats i et mostrarà un pla abans d’importar. Pots guardar per sessions i continuar després; els comprovants ja verificats s’exclouen del següent lot per defecte."
+            flowHint.stringValue = L("Desmarca el que no vulgues guardar. «Guardar a Fotos» revisarà duplicats i et mostrarà un pla abans d’importar. Pots guardar per sessions i continuar després; els comprovants ja verificats s’exclouen del següent lot per defecte.")
         } else if index == 4 {
-            flowHint.stringValue = "Ací veus només fitxers sense còpia exacta segons la comprovació guardada. Marca el punt de llibre per conservar-los; després revisa la selecció."
+            flowHint.stringValue = L("Ací veus només fitxers sense còpia exacta segons la comprovació guardada. Marca el punt de llibre per conservar-los; després revisa la selecció.")
         } else if index == 1 {
-            flowHint.stringValue = "Encara no sabem si aquests fitxers són a Fotos. Prem «Comparar amb Fotos» i permet els originals d’iCloud per comprovar-los."
+            flowHint.stringValue = L("Encara no sabem si aquests fitxers són a Fotos. Prem «Comparar amb Fotos» i permet els originals d’iCloud per comprovar-los.")
         } else {
-            flowHint.stringValue = "Per triar només fitxers sense còpia exacta, entra en «1. Triar fotos». Pots veure cada imatge amb doble clic."
+            flowHint.stringValue = L("Per triar només fitxers sense còpia exacta, entra en «1. Triar fotos». Pots veure cada imatge amb doble clic.")
         }
         // Tinted only while actionable: a disabled tinted bezel makes its title unreadable.
         for (button,color) in [(compareButton,wamediaJade),(inventoryButton,wamediaJade),(planButton,wamediaJade),(exportButton,wamediaJade),(savePhotosButton,wamediaAmber)] as [(NSButton?,NSColor)] {

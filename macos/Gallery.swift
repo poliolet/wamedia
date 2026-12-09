@@ -28,16 +28,16 @@ func symbol(_ name: String, size: CGFloat = 13, weight: NSFont.Weight = .semibol
 func mediaStatus(_ row: [String:Any]) -> (text: String, symbol: String, color: NSColor) {
     if let state = row["save_status"] as? String {
         switch state {
-        case "exact": return ("Còpia exacta a Fotos","checkmark.circle.fill",.systemGreen)
-        case "eligible": return ("Es pot importar","plus.circle.fill",.systemBlue)
-        case "blocked": return ("Pendent de comprovar","icloud.fill",.systemGray)
+        case "exact": return (L("Còpia exacta a Fotos"),"checkmark.circle.fill",.systemGreen)
+        case "eligible": return (L("Es pot importar"),"plus.circle.fill",.systemBlue)
+        case "blocked": return (L("Pendent de comprovar"),"icloud.fill",.systemGray)
         default: break
         }
     }
     switch row["status"] as? String {
-    case "exact": return ("Ja és a Fotos","checkmark.circle.fill",.systemGreen)
-    case "no_exact_match": return ("Sense còpia exacta a Fotos","plus.circle.fill",.systemBlue)
-    default: return ("Pendent de comprovar","icloud.fill",.systemGray)
+    case "exact": return (L("Ja és a Fotos"),"checkmark.circle.fill",.systemGreen)
+    case "no_exact_match": return (L("Sense còpia exacta a Fotos"),"plus.circle.fill",.systemBlue)
+    default: return (L("Pendent de comprovar"),"icloud.fill",.systemGray)
     }
 }
 
@@ -113,7 +113,7 @@ final class MediaCard: NSCollectionViewItem {
         picture.radius = 8; picture.translatesAutoresizingMaskIntoConstraints = false; card.addSubview(picture)
         keep.setButtonType(.toggle); keep.isBordered = false; keep.title = ""; keep.imagePosition = .imageOnly
         keep.image = symbol("bookmark",size:11); keep.alternateImage = symbol("bookmark.fill",size:11)
-        keep.setAccessibilityLabel("Conservar"); keep.toolTip = "Conservar"
+        keep.setAccessibilityLabel(L("Conservar")); keep.toolTip = L("Conservar")
         keep.wantsLayer = true; keep.layer?.cornerRadius = 12; keep.target = self; keep.action = #selector(toggleKeep)
         keep.translatesAutoresizingMaskIntoConstraints = false; card.addSubview(keep)
         let status = chip(statusIcon,diameter:22); card.addSubview(status)
@@ -135,15 +135,15 @@ final class MediaCard: NSCollectionViewItem {
     func configure(_ row: [String:Any], url: URL?, cache: NSCache<NSString,NSImage>, loaded: @escaping () -> Void) {
         _ = view; prepareForReuse()
         let kind = row["kind"] as? String ?? ""; let video = ["mp4","mov"].contains(kind)
-        let name = row["display_name"] as? String ?? (video ? "Vídeo" : "Foto")
+        let name = row["display_name"] as? String ?? (video ? L("Vídeo") : L("Foto"))
         let size = (row["size"] as? NSNumber)?.int64Value ?? 0
         let group=row["duplicate"] as? [String:Any]
-        duplicateBadge.stringValue=row["duplicate_caption"] as? String ?? (group == nil ? "" : "\(group?["count"] ?? 1) còpies")
+        duplicateBadge.stringValue=row["duplicate_caption"] as? String ?? (group == nil ? "" : L("{0} còpies", group?["count"] ?? 1))
         duplicateBadge.isHidden=duplicateBadge.stringValue.isEmpty
         let state = mediaStatus(row)
         statusIcon.image = statusSymbol(state,size:13)
         statusIcon.setAccessibilityLabel(state.text); videoMark.isHidden = !video
-        view.setAccessibilityLabel(name); view.toolTip = "\(name) · \(kind.uppercased()) · \(ByteCountFormatter.string(fromByteCount:size,countStyle:.file))\n\(state.text)\(url == nil ? " · no disponible" : "")\nDoble clic per veure’l."
+        view.setAccessibilityLabel(name); view.toolTip = L("{0} · {1} · {2}\n{3}{4}\nDoble clic per veure’l.", name, kind.uppercased(), localizedBytes(size), state.text, url == nil ? L(" · no disponible") : "")
         picture.placeholder = true; picture.image = symbol(video ? "play.rectangle" : "photo",size:28,weight:.regular,color:.tertiaryLabelColor)
         guard let url = url else { return }
         representedPath = url.path
@@ -222,7 +222,7 @@ final class Gallery: NSObject, NSCollectionViewDataSource, NSCollectionViewDeleg
             preview.autostarts = false; preview.shouldCloseWithWindow = false; window.contentView = preview
             previewView = preview; previewWindow = window; window.center()
         }
-        previewWindow?.title = rows[i]["display_name"] as? String ?? "Previsualització"
+        previewWindow?.title = rows[i]["display_name"] as? String ?? L("Previsualització")
         previewView?.previewItem = url as NSURL; previewWindow?.makeKeyAndOrderFront(nil)
     }
 }
@@ -245,7 +245,7 @@ func galleryFixture() throws -> (URL, [[String:Any]]) {
         let hash = SHA256.hash(data:data).map { String(format:"%02x",$0) }.joined()
         let relative = "unknown-date/"+hash+".png"
         try data.write(to:root.appendingPathComponent("exports").appendingPathComponent(relative))
-        rows.append(["relative":relative,"kind":"png","size":data.count,"status":i < 2 ? "exact" : "not_confirmed","display_name":"Foto \(i+1)","photos":[]])
+        rows.append(["relative":relative,"kind":"png","size":data.count,"status":i < 2 ? "exact" : "not_confirmed","display_name":L("Foto {0}", i+1),"photos":[]])
     }
     precondition(localMediaURL(archive:root,relative:"../private-file") == nil)
     let link = directory.appendingPathComponent(String(repeating:"f",count:64)+".png")

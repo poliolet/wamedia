@@ -2,6 +2,10 @@
 
 A local-first WhatsApp media archiver for macOS, in development, with a native interface over a Python extraction engine. The product goal is to free iPhone space after users preserve their important WhatsApp media in Photos or another destination without duplicates. Wamedia is open-source software licensed under [Apache-2.0](LICENSE), permitting commercial use and distribution under its terms. See [project licensing](docs/LICENSING.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
+## Languages and user guides
+
+Wamedia 0.17 supports **Català, Español and English**, with a persistent globe/menu selector. [Language behavior](docs/LOCALIZATION.md) · [English guide](docs/USER_GUIDE_EN.md) · [Guía en español](docs/GUIA_USUARIO_ES.md). The localized standalone candidate remains a local development build, not a notarized public release.
+
 ## Com usar Wamedia
 
 **[Obri el manual d’ús complet en català →](docs/GUIA_USUARI.md)**
@@ -18,7 +22,7 @@ El recorregut és **extraure → comparar amb Fotos → triar → guardar i veri
 - [Comprovants i preparació de la neteja de l’iPhone](docs/GUIA_USUARI.md#espai)
 - [Problemes habituals](docs/GUIA_USUARI.md#problemes)
 
-La guia correspon a la versió local de desenvolupament 0.15. No hi ha un instal·lador públic universal; [compilar per a desenvolupament](macos/README.md#offline-developer-build-and-tests) requereix un entorn revisat.
+La guia correspon a la versió local de desenvolupament 0.17. No hi ha un instal·lador públic universal; [compilar per a desenvolupament](macos/README.md#offline-developer-build-and-tests) requereix un entorn revisat.
 
 ## Current implementation
 

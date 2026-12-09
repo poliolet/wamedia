@@ -51,4 +51,4 @@ This produces a read-only DMG containing the app and testing instructions. It re
 
 ## Remaining distribution work
 
-A clean receiving-Mac acceptance run, supported-system matrix, Developer ID/hardened-runtime/notarization pipeline and a reviewed downloadable release remain required. See [distribution milestones](DISTRIBUTION.md). This increment does not implement selectable languages, an updater or WhatsApp deletion.
+A clean receiving-Mac acceptance run, supported-system matrix, Developer ID/hardened-runtime/notarization pipeline and a reviewed downloadable release remain required. See [distribution milestones](DISTRIBUTION.md). Version 0.17 adds [selectable languages](LOCALIZATION.md). An updater and WhatsApp deletion remain outside scope.

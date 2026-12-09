@@ -32,16 +32,16 @@ final class FastReviewController: NSObject, NSWindowDelegate {
     private var shownURL: URL?
     override init() {
         window = ReviewWindow(contentRect:NSRect(x:0,y:0,width:1000,height:800),styleMask:[.titled,.closable,.resizable],backing:.buffered,defer:false)
-        super.init(); window.isReleasedWhenClosed = false; window.delegate = self; window.title = "Revisió ràpida"; window.minSize = NSSize(width:720,height:600)
+        super.init(); window.isReleasedWhenClosed = false; window.delegate = self; window.title = L("Revisió ràpida"); window.minSize = NSSize(width:720,height:600)
         // QLPreviewView.close() is terminal. This controller reuses its window
         // after Gallery/Escape, so retain the renderer until controller teardown.
         preview.shouldCloseWithWindow = false
         preview.autostarts = false
         title.font = .systemFont(ofSize:17,weight:.semibold)
         detail.maximumNumberOfLines = 3
-        let buttons = [("←","previous"),("C · Conservar","keep"),("N · No conservar","reject"),("D · Dubte","doubt"),("→","next"),("⌘Z · Desfer","undo"),("Veure còpies","copies"),("Galeria · Esc","close")]
+        let buttons = [("←","previous"),(L("C · Conservar"),"keep"),(L("N · No conservar"),"reject"),(L("D · Dubte"),"doubt"),("→","next"),(L("⌘Z · Desfer"),"undo"),(L("Veure còpies"),"copies"),(L("Galeria · Esc"),"close")]
         for (text,key) in buttons { let b = NSButton(title:text,target:self,action:#selector(click(_:))); b.identifier = .init(key); b.bezelStyle = .rounded; controls.append(b) }
-        let legend = NSTextField(wrappingLabelWithString:"C / N / D decideixen i avancen després de guardar. Fletxes: navegar. Espai: reproduir/pausar. «No conservar» no esborra res.")
+        let legend = NSTextField(wrappingLabelWithString:L("C / N / D decideixen i avancen després de guardar. Fletxes: navegar. Espai: reproduir/pausar. «No conservar» no esborra res."))
         let stack = NSStackView(views:[title,detail,preview,NSStackView(views:Array(controls.prefix(5))),NSStackView(views:Array(controls.dropFirst(5))),legend]); stack.orientation = .vertical; stack.alignment = .leading; stack.spacing = 12
         preview.translatesAutoresizingMaskIntoConstraints = false
         pin(stack,in:window.contentView!,insets:NSEdgeInsets(top:16,left:16,bottom:16,right:16))
@@ -63,12 +63,12 @@ final class FastReviewController: NSObject, NSWindowDelegate {
         let url = row.flatMap { localMediaURL(archive:archive,relative:$0["relative"] as? String ?? "") }
         ready = url != nil
         hasCopies = row?["duplicate"] != nil
-        title.stringValue = row == nil ? (cursor < total ? "Element no disponible" : "Cua acabada · \(total) elements") : "\(row?["display_name"] ?? "Fitxer") · \(cursor+1) / \(total)"
-        let state = ["pending":"Pendent", "keep":"Conservar", "reject":"No conservar", "doubt":"Dubte"][row?["decision"] as? String ?? "pending"] ?? "Pendent"
-        detail.stringValue = row == nil ? "Pots tornar a la galeria, revisar la selecció i guardar-la per lots." : "\(source) · \(state)\(ready ? "" : " · No disponible: navega sense decidir")"
+        title.stringValue = row == nil ? (cursor < total ? L("Element no disponible") : L("Cua acabada · {0} elements", total)) : "\(row?["display_name"] ?? L("Fitxer")) · \(cursor+1) / \(total)"
+        let state = ["pending":L("Pendent"), "keep":L("Conservar"), "reject":L("No conservar"), "doubt":L("Dubte")][row?["decision"] as? String ?? "pending"] ?? L("Pendent")
+        detail.stringValue = row == nil ? L("Pots tornar a la galeria, revisar la selecció i guardar-la per lots.") : "\(L10n.storedLabel(source)) · \(state)\(ready ? "" : L(" · No disponible: navega sense decidir"))"
         if let group=row?["duplicate"] as? [String:Any] {
-            detail.stringValue += " · \(group["count"] ?? 1) còpies · Mostrant la versió triada. La decisió s’aplica al grup."
-            if group["conflict"] as? Bool == true { detail.stringValue += " Decisions anteriors en conflicte: tria C, N o D per resoldre’l." }
+            detail.stringValue += L(" · {0} còpies · Mostrant la versió triada. La decisió s’aplica al grup.", group["count"] ?? 1)
+            if group["conflict"] as? Bool == true { detail.stringValue += L(" Decisions anteriors en conflicte: tria C, N o D per resoldre’l.") }
         }
         if url != shownURL { preview.previewItem = url as NSURL?; shownURL = url }
         setBusy(busy)

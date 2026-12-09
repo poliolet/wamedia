@@ -1,6 +1,6 @@
 # First downloadable macOS release
 
-Status: implementation plan with a [0.16 portable local candidate](PORTABLE_BUILD.md). A signed/notarized public download and clean-machine qualification remain pending. Apache-2.0 is adopted; see [licensing](LICENSING.md).
+Status: implementation plan with a [0.17 portable, localized local candidate](PORTABLE_BUILD.md). A signed/notarized public download and clean-machine qualification remain pending. Apache-2.0 is adopted; see [licensing](LICENSING.md).
 
 ## User experience to deliver
 
@@ -18,8 +18,8 @@ No Terminal, Homebrew, Python installation or developer tools should be needed o
 - It compiles for the build machine's architecture and uses ad-hoc signing. A macOS 13 deployment target is not evidence that every workflow and bundled dependency is tested on macOS 13 or Intel.
 - Python/native libraries need a complete, pinned, relocatable runtime inventory, license notices and signing treatment.
 - `Bridge.start` uses the configured absolute interpreter path. Confinement profiles contain development paths. These must support the shipped layout without expanding access to personal data or permitting extraction networking.
-- User-facing text is embedded in Swift and report generation; locale formatting is partly fixed to Catalan. The app has no language selector or bundled localization catalog.
-- There is no signed binary release pipeline, disk-image build or receiving-Mac acceptance result in this repository.
+- Version 0.17 includes ca/es/en catalogs, a persistent live selector, localized reports and permission descriptions. See [language behavior and acceptance](LOCALIZATION.md). macOS-owned panels may follow the system language.
+- A local disk-image packager exists. A signed binary release pipeline and receiving-Mac acceptance remain pending.
 
 ## Increment 1: a portable core candidate
 

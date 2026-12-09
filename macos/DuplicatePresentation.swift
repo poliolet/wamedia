@@ -53,7 +53,7 @@ struct DuplicateVariantChoice {
         rows.enumerated().map { index,item in
             var row=item
             let chosen=item["asset"] as? String==representative
-            row["display_name"]="\(item["duplicate_origin"] as? String ?? "")Variant \(index+1) · \(item["width"] ?? 0) × \(item["height"] ?? 0)\(chosen ? " · Versió triada":"")"
+            row["display_name"]=L("{0}Variant {1} · {2} × {3}{4}", item["duplicate_origin"] as? String ?? "", index+1, item["width"] ?? 0, item["height"] ?? 0, chosen ? L(" · Versió triada"):"")
             row["duplicate_caption"]="\(chosen ? "★ ":"")\(item["duplicate_origin"] as? String ?? "")\(item["width"] ?? 0) × \(item["height"] ?? 0)"
             return row
         }

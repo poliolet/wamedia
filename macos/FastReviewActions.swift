@@ -2,7 +2,7 @@ import AppKit
 
 extension AppController {
     func makeReviewActions() -> NSView {
-        let actions:[(String,Selector)] = [("Revisió ràpida",#selector(startFastReview)),("Continuar",#selector(continueFastReview)),("Revisat fins ací…",#selector(markReviewedRange)),("Desfer",#selector(undoReview)),("Buscar duplicats…",#selector(scanDuplicates)),("Veure grups",#selector(inspectDuplicates))]
+        let actions:[(String,Selector)] = [(L("Revisió ràpida"),#selector(startFastReview)),(L("Continuar"),#selector(continueFastReview)),(L("Revisat fins ací…"),#selector(markReviewedRange)),(L("Desfer"),#selector(undoReview)),(L("Buscar duplicats…"),#selector(scanDuplicates)),(L("Veure grups"),#selector(inspectDuplicates))]
         reviewButtons = actions.map { button($0.0,$0.1) }
         let stack=NSStackView(views:[row(Array(reviewButtons.prefix(4))),row(Array(reviewButtons.dropFirst(4)))]);stack.orientation = .vertical;stack.alignment = .leading;stack.spacing=6;return stack
     }
@@ -12,7 +12,7 @@ extension AppController {
         let queue = filteredRows.filter { revisit || ($0["decision"] as? String ?? "pending") == "pending" || ($0["duplicate"] as? [String:Any])?["conflict"] as? Bool == true }.compactMap { $0["asset"] as? String }
         guard !queue.isEmpty else { return }
         reviewOpenRequested = true; keepRows = []
-        launch(["operation":"preservation_review_start","archive":selected,"queue":queue,"source":filter.titleOfSelectedItem ?? "Revisió"],state:"review")
+        launch(["operation":"preservation_review_start","archive":selected,"queue":queue,"source":filter.titleOfSelectedItem ?? L("Revisió")],state:"review")
     }
     @objc func continueFastReview() {
         guard !busy else { return }
@@ -51,16 +51,16 @@ extension AppController {
         launch(["operation":"preservation_review_undo","archive":selected],state:"review")
     }
     @objc func markReviewedRange() {
-        guard !busy, let selected = selected, let index = gallery.selectedIndex, index < filteredRows.count else { status.stringValue = "Selecciona l’última foto del tram que has revisat."; return }
+        guard !busy, let selected = selected, let index = gallery.selectedIndex, index < filteredRows.count else { status.stringValue = L("Selecciona l’última foto del tram que has revisat."); return }
         let rows = Array(filteredRows.prefix(index+1)), queue = rows.compactMap { $0["asset"] as? String }
         let count = rows.filter { ($0["decision"] as? String ?? "pending") == "pending" }.count
-        guard count > 0 else { status.stringValue = "Aquest tram ja té decisions."; return }
-        let alert = NSAlert(); alert.messageText = "Has revisat aquest tram?"
-        alert.informativeText = "De \(rows.first?["display_name"] ?? "inici") a \(rows.last?["display_name"] ?? "final") en la vista actual: \(count) pendents passaran a «No conservar». Conservar i Dubte es mantenen. Pots desfer el lot; no s’esborra res."
-        alert.addButton(withTitle:"Sí, marcar el tram"); alert.addButton(withTitle:"Cancel·lar")
+        guard count > 0 else { status.stringValue = L("Aquest tram ja té decisions."); return }
+        let alert = NSAlert(); alert.messageText = L("Has revisat aquest tram?")
+        alert.informativeText = L("De {0} a {1} en la vista actual: {2} pendents passaran a «No conservar». Conservar i Dubte es mantenen. Pots desfer el lot; no s’esborra res.", rows.first?["display_name"] ?? L("inici"), rows.last?["display_name"] ?? L("final"), count)
+        alert.addButton(withTitle:L("Sí, marcar el tram")); alert.addButton(withTitle:L("Cancel·lar"))
         guard alert.runModal() == .alertFirstButtonReturn else { return }
         keepRows = []
         // One operation freezes the exact visible interval and commits its decisions.
-        launch(["operation":"preservation_review_range","archive":selected,"queue":queue,"source":filter.titleOfSelectedItem ?? "Tram","id":UUID().uuidString.lowercased(),"confirm":true],state:"review")
+        launch(["operation":"preservation_review_range","archive":selected,"queue":queue,"source":filter.titleOfSelectedItem ?? L("Tram"),"id":UUID().uuidString.lowercased(),"confirm":true],state:"review")
     }
 }

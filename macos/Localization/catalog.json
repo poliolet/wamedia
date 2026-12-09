@@ -1,0 +1,2018 @@
+{
+  "\n\nSón comprovants del moment del guardat. Una nova operació tornarà a comprovar el destí. No acrediten una còpia independent ni autoritzen esborrar originals.": {
+    "ca": "\n\nSón comprovants del moment del guardat. Una nova operació tornarà a comprovar el destí. No acrediten una còpia independent ni autoritzen esborrar originals.",
+    "es": "\n\nSon comprobantes del momento del guardado. Una nueva operación volverá a comprobar el destino. No acreditan una copia independiente ni autorizan borrar originales.",
+    "en": "\n\nThese receipts record verification at the time of saving. A new operation will check the destination again. They do not prove an independent copy or authorize deleting originals."
+  },
+  " Codi: ": {
+    "ca": " Codi: ",
+    "es": " Código: ",
+    "en": " Code: "
+  },
+  " Decisions anteriors en conflicte: tria C, N o D per resoldre’l.": {
+    "ca": " Decisions anteriors en conflicte: tria C, N o D per resoldre’l.",
+    "es": " Hay decisiones anteriores en conflicto: pulsa C, N o D para resolverlo.",
+    "en": " Previous decisions conflict: press C, N or D to resolve them."
+  },
+  " · No disponible: navega sense decidir": {
+    "ca": " · No disponible: navega sense decidir",
+    "es": " · No disponible: navega sin decidir",
+    "en": " · Unavailable: browse without deciding"
+  },
+  " · Versió triada": {
+    "ca": " · Versió triada",
+    "es": " · Versión elegida",
+    "en": " · Chosen version"
+  },
+  " · no disponible": {
+    "ca": " · no disponible",
+    "es": " · no disponible",
+    "en": " · unavailable"
+  },
+  " · {0} còpies · Mostrant la versió triada. La decisió s’aplica al grup.": {
+    "ca": " · {0} còpies · Mostrant la versió triada. La decisió s’aplica al grup.",
+    "es": " · {0} copias · Mostrando la versión elegida. La decisión se aplica al grupo.",
+    "en": " · {0} copies · Showing the chosen version. Your decision applies to the group."
+  },
+  "0 per conservar": {
+    "ca": "0 per conservar",
+    "es": "0 para conservar",
+    "en": "0 to keep"
+  },
+  "1 sense còpia exacta · 2 a Fotos · 3 pendents": {
+    "ca": "1 sense còpia exacta · 2 a Fotos · 3 pendents",
+    "es": "1 sin copia exacta · 2 en Fotos · 3 pendientes",
+    "en": "1 without an exact copy · 2 in Photos · 3 unresolved"
+  },
+  "1. Triar fotos": {
+    "ca": "1. Triar fotos",
+    "es": "1. Elegir fotos",
+    "en": "1. Choose photos"
+  },
+  "2 ja són a Fotos · 4 sense confirmar": {
+    "ca": "2 ja són a Fotos · 4 sense confirmar",
+    "es": "2 ya están en Fotos · 4 sin confirmar",
+    "en": "2 already in Photos · 4 unconfirmed"
+  },
+  "2. Revisar selecció": {
+    "ca": "2. Revisar selecció",
+    "es": "2. Revisar selección",
+    "en": "2. Review selection"
+  },
+  "3. Guardar a Fotos…": {
+    "ca": "3. Guardar a Fotos…",
+    "es": "3. Guardar en Fotos…",
+    "en": "3. Save to Photos…"
+  },
+  "A Fotos com a": {
+    "ca": "A Fotos com a",
+    "es": "En Fotos como",
+    "en": "In Photos as"
+  },
+  "A l’arxiu": {
+    "ca": "A l’arxiu",
+    "es": "En el archivo",
+    "en": "In the archive"
+  },
+  "Absència exacta comprovada": {
+    "ca": "Absència exacta comprovada",
+    "es": "Ausencia exacta comprobada",
+    "en": "No exact copy found within checked scope"
+  },
+  "Accés a Fotos no concedit. Activa Wamedia a Configuració del Sistema → Privacitat i seguretat → Fotos i torna a comparar.": {
+    "ca": "Accés a Fotos no concedit. Activa Wamedia a Configuració del Sistema → Privacitat i seguretat → Fotos i torna a comparar.",
+    "es": "Acceso a Fotos no concedido. Activa Wamedia en Ajustes del Sistema → Privacidad y seguridad → Fotos y vuelve a comparar.",
+    "en": "Photos access was not granted. Enable Wamedia in System Settings → Privacy & Security → Photos, then compare again."
+  },
+  "Ací veus només fitxers sense còpia exacta segons la comprovació guardada. Marca el punt de llibre per conservar-los; després revisa la selecció.": {
+    "ca": "Ací veus només fitxers sense còpia exacta segons la comprovació guardada. Marca el punt de llibre per conservar-los; després revisa la selecció.",
+    "es": "Aquí solo ves archivos sin copia exacta según la comprobación guardada. Marca el marcador para conservarlos y después revisa la selección.",
+    "en": "This view shows only files without an exact copy according to the saved check. Use the bookmark to keep them, then review your selection."
+  },
+  "Amagar en la galeria": {
+    "ca": "Amagar en la galeria",
+    "es": "Ocultar en la galería",
+    "en": "Hide in gallery"
+  },
+  "Amagar possibles memes (experimental)": {
+    "ca": "Amagar possibles memes (experimental)",
+    "es": "Ocultar posibles memes (experimental)",
+    "en": "Hide possible memes (experimental)"
+  },
+  "Amagar suggeriments experimentals?": {
+    "ca": "Amagar suggeriments experimentals?",
+    "es": "¿Ocultar sugerencias experimentales?",
+    "en": "Hide experimental suggestions?"
+  },
+  "Analitzar aquest lot amb IA local?": {
+    "ca": "Analitzar aquest lot amb IA local?",
+    "es": "¿Analizar este lote con IA local?",
+    "en": "Analyze this batch with local AI?"
+  },
+  "Analitzar fins a 20": {
+    "ca": "Analitzar fins a 20",
+    "es": "Analizar hasta 20",
+    "en": "Analyze up to 20"
+  },
+  "Analitzar localment": {
+    "ca": "Analitzar localment",
+    "es": "Analizar localmente",
+    "en": "Analyze locally"
+  },
+  "Aquest arxiu està obert en un altre procés.": {
+    "ca": "Aquest arxiu està obert en un altre procés.",
+    "es": "Este archivo está abierto en otro proceso.",
+    "en": "This archive is open in another process."
+  },
+  "Aquest tram ja té decisions.": {
+    "ca": "Aquest tram ja té decisions.",
+    "es": "Este tramo ya tiene decisiones.",
+    "en": "This range already has decisions."
+  },
+  "Aquesta carpeta no conté Manifest.db. Entra dins de Backup i selecciona la carpeta de la còpia.": {
+    "ca": "Aquesta carpeta no conté Manifest.db. Entra dins de Backup i selecciona la carpeta de la còpia.",
+    "es": "Esta carpeta no contiene Manifest.db. Abre Backup y selecciona la carpeta de la copia.",
+    "en": "This folder does not contain Manifest.db. Open Backup and select the individual backup folder."
+  },
+  "Arxiu {0} · nou": {
+    "ca": "Arxiu {0} · nou",
+    "es": "Archivo {0} · nuevo",
+    "en": "Archive {0} · new"
+  },
+  "Arxiu {0} · {1} fitxers": {
+    "ca": "Arxiu {0} · {1} fitxers",
+    "es": "Archivo {0} · {1} archivos",
+    "en": "Archive {0} · {1} files"
+  },
+  "Aturant la comparació i conservant el resultat parcial…": {
+    "ca": "Aturant la comparació i conservant el resultat parcial…",
+    "es": "Deteniendo la comparación y conservando el resultado parcial…",
+    "en": "Stopping comparison and keeping the partial result…"
+  },
+  "Buscar duplicats": {
+    "ca": "Buscar duplicats",
+    "es": "Buscar duplicados",
+    "en": "Find duplicates"
+  },
+  "Buscar duplicats…": {
+    "ca": "Buscar duplicats…",
+    "es": "Buscar duplicados…",
+    "en": "Find duplicates…"
+  },
+  "Buscar fotos repetides en aquest arxiu?": {
+    "ca": "Buscar fotos repetides en aquest arxiu?",
+    "es": "¿Buscar fotos repetidas en este archivo?",
+    "en": "Find repeated photos in this archive?"
+  },
+  "Buscarem còpies exactes a la biblioteca accessible de Fotos abans d’oferir una importació. Sense accés a tots els originals, els casos no confirmats quedaran bloquejats. Els comprovants són datats: desmarca l’opció de pendents si vols tornar a verificar els ja guardats.\n\nFotos pot mantindre originals només a iCloud. Descarregar-los permet comparar-ne el contingut, però pot consumir temps, xarxa i espai al Mac. Els àlbums bloquejats o altres biblioteques poden quedar fora de l’accés de l’app.": {
+    "ca": "Buscarem còpies exactes a la biblioteca accessible de Fotos abans d’oferir una importació. Sense accés a tots els originals, els casos no confirmats quedaran bloquejats. Els comprovants són datats: desmarca l’opció de pendents si vols tornar a verificar els ja guardats.\n\nFotos pot mantindre originals només a iCloud. Descarregar-los permet comparar-ne el contingut, però pot consumir temps, xarxa i espai al Mac. Els àlbums bloquejats o altres biblioteques poden quedar fora de l’accés de l’app.",
+    "es": "Buscaremos copias exactas en la biblioteca accesible de Fotos antes de ofrecer una importación. Sin acceso a todos los originales, los casos sin confirmar quedarán bloqueados. Los comprobantes tienen fecha: desmarca la opción de pendientes si quieres verificar de nuevo los ya guardados.\n\nFotos puede mantener originales solo en iCloud. Descargarlos permite comparar su contenido, pero puede consumir tiempo, red y espacio en el Mac. Los álbumes bloqueados u otras bibliotecas pueden quedar fuera del acceso de la app.",
+    "en": "We will look for exact copies in the accessible Photos library before offering an import. Without access to all originals, unconfirmed items remain blocked. Receipts are dated: deselect the pending-only option to reverify previously saved items.\n\nPhotos may keep originals only in iCloud. Downloading them lets us compare their contents, but may use time, network data and Mac storage. Locked albums or other libraries may be inaccessible to the app."
+  },
+  "C / N / D decideixen i avancen després de guardar. Fletxes: navegar. Espai: reproduir/pausar. «No conservar» no esborra res.": {
+    "ca": "C / N / D decideixen i avancen després de guardar. Fletxes: navegar. Espai: reproduir/pausar. «No conservar» no esborra res.",
+    "es": "C / N / D deciden y avanzan tras guardar. Flechas: navegar. Espacio: reproducir/pausar. «No conservar» no borra nada.",
+    "en": "C / N / D save your decision and advance. Arrows: navigate. Space: play/pause. “Do not keep” does not delete anything."
+  },
+  "C · Conservar": {
+    "ca": "C · Conservar",
+    "es": "C · Conservar",
+    "en": "C · Keep"
+  },
+  "Cada fitxer es copia i es verifica. Pots pausar quan vulguis: el que ja està verificat es conserva.": {
+    "ca": "Cada fitxer es copia i es verifica. Pots pausar quan vulguis: el que ja està verificat es conserva.",
+    "es": "Cada archivo se copia y se verifica. Puedes pausar cuando quieras: lo que ya está verificado se conserva.",
+    "en": "Each file is copied and verified. Pause at any time: verified files are kept."
+  },
+  "Cal accés complet a Fotos per comprovar duplicats abans d’importar. Revisa el permís de Wamedia a Configuració del Sistema → Privacitat i seguretat → Fotos.": {
+    "ca": "Cal accés complet a Fotos per comprovar duplicats abans d’importar. Revisa el permís de Wamedia a Configuració del Sistema → Privacitat i seguretat → Fotos.",
+    "es": "Se necesita acceso completo a Fotos para comprobar duplicados antes de importar. Revisa el permiso de Wamedia en Ajustes del Sistema → Privacidad y seguridad → Fotos.",
+    "en": "Full Photos access is required to check duplicates before importing. Check Wamedia’s permission in System Settings → Privacy & Security → Photos."
+  },
+  "Calen almenys 4 GiB lliures per iniciar el procés.": {
+    "ca": "Calen almenys 4 GiB lliures per iniciar el procés.",
+    "es": "Se necesitan al menos 4 GiB libres para iniciar el proceso.",
+    "en": "At least 4 GiB of free space is required to start."
+  },
+  "Carpeta d’arxiu": {
+    "ca": "Carpeta d’arxiu",
+    "es": "Carpeta del archivo",
+    "en": "Archive folder"
+  },
+  "Classifica imatges estàtiques en lots de fins a 20. No decideix què és important per a tu ni detecta reenviaments massius. Vídeos i animacions queden sense analitzar. No envia les imatges a Internet.\n\nAquesta versió reutilitza l’entorn MLX revisat de la prova local (carpeta amb runtime i model). Encara no és un instal·lador general per a altres Mac. La qualitat no està validada per descartar records.": {
+    "ca": "Classifica imatges estàtiques en lots de fins a 20. No decideix què és important per a tu ni detecta reenviaments massius. Vídeos i animacions queden sense analitzar. No envia les imatges a Internet.\n\nAquesta versió reutilitza l’entorn MLX revisat de la prova local (carpeta amb runtime i model). Encara no és un instal·lador general per a altres Mac. La qualitat no està validada per descartar records.",
+    "es": "Clasifica imágenes estáticas en lotes de hasta 20. No decide qué es importante para ti ni detecta reenvíos masivos. Los vídeos y las animaciones quedan sin analizar. No envía las imágenes a Internet.\n\nEsta versión reutiliza el entorno MLX revisado de la prueba local (carpeta con runtime y modelo). Todavía no es un instalador general para otros Mac. La calidad no está validada para descartar recuerdos.",
+    "en": "Classifies still images in batches of up to 20. It does not decide what matters to you or detect mass forwards. Videos and animations are not analyzed. Images are not sent to the Internet.\n\nThis version reuses the reviewed MLX environment from the local experiment (a folder containing runtime and model). It is not yet a general installer for other Macs. Its quality has not been validated for discarding memories."
+  },
+  "Coincidències exactes per mida i SHA-256. Recursos llegits: {0}. No disponibles localment: {1}. Canvis observats a Fotos: {2}. Sense importacions ni eliminacions.": {
+    "ca": "Coincidències exactes per mida i SHA-256. Recursos llegits: {0}. No disponibles localment: {1}. Canvis observats a Fotos: {2}. Sense importacions ni eliminacions.",
+    "es": "Coincidencias exactas por tamaño y SHA-256. Recursos leídos: {0}. No disponibles localmente: {1}. Cambios observados en Fotos: {2}. Sin importaciones ni eliminaciones.",
+    "en": "Exact matches by size and SHA-256. Resources read: {0}. Unavailable locally: {1}. Changes observed in Photos: {2}. No imports or deletions."
+  },
+  "Comença amb «Comparar amb Fotos». Després podràs triar els fitxers sense còpia exacta.": {
+    "ca": "Comença amb «Comparar amb Fotos». Després podràs triar els fitxers sense còpia exacta.",
+    "es": "Empieza con «Comparar con Fotos». Después podrás elegir los archivos sin copia exacta.",
+    "en": "Start with “Compare with Photos”. You can then choose files without an exact copy."
+  },
+  "Comparació acabada. Revisa els fitxers i la cobertura a «Per revisar».": {
+    "ca": "Comparació acabada. Revisa els fitxers i la cobertura a «Per revisar».",
+    "es": "Comparación terminada. Revisa los archivos y la cobertura en «Por revisar».",
+    "en": "Comparison finished. Review files and coverage in “To review”."
+  },
+  "Comparació anterior {0}": {
+    "ca": "Comparació anterior {0}",
+    "es": "Comparación anterior {0}",
+    "en": "Previous comparison {0}"
+  },
+  "Comparació guardada": {
+    "ca": "Comparació guardada",
+    "es": "Comparación guardada",
+    "en": "Saved comparison"
+  },
+  "Comparació nova": {
+    "ca": "Comparació nova",
+    "es": "Comparación nueva",
+    "en": "New comparison"
+  },
+  "Comparant amb Fotos · {0} de {1} · {2} iguals": {
+    "ca": "Comparant amb Fotos · {0} de {1} · {2} iguals",
+    "es": "Comparando con Fotos · {0} de {1} · {2} iguales",
+    "en": "Comparing with Photos · {0} of {1} · {2} matches"
+  },
+  "Comparar amb Fotos": {
+    "ca": "Comparar amb Fotos",
+    "es": "Comparar con Fotos",
+    "en": "Compare with Photos"
+  },
+  "Comparar amb Fotos quan acabe l’exportació": {
+    "ca": "Comparar amb Fotos quan acabe l’exportació",
+    "es": "Comparar con Fotos al terminar la exportación",
+    "en": "Compare with Photos after export"
+  },
+  "Comparar amb un altre grup…": {
+    "ca": "Comparar amb un altre grup…",
+    "es": "Comparar con otro grupo…",
+    "en": "Compare with another group…"
+  },
+  "Comparar còpies amb Fotos": {
+    "ca": "Comparar còpies amb Fotos",
+    "es": "Comparar copias con Fotos",
+    "en": "Compare copies with Photos"
+  },
+  "Comparar en només lectura": {
+    "ca": "Comparar en només lectura",
+    "es": "Comparar en solo lectura",
+    "en": "Compare read-only"
+  },
+  "Comparar i unir dos grups": {
+    "ca": "Comparar i unir dos grups",
+    "es": "Comparar y unir dos grupos",
+    "en": "Compare and merge two groups"
+  },
+  "Compararem fotos i vídeos amb còpies exactes de la biblioteca de Fotos d’aquest Mac, inclosos els recursos d’iCloud que permeta consultar. No s’importarà ni s’esborrarà res.\n\nPer comprovar originals que només són a iCloud, pots permetre’n la descàrrega. Pot consumir temps, dades i espai al Mac. Els casos que no puguem llegir quedaran pendents. Les versions editades o recomprimides poden semblar iguals sense ser còpies exactes.": {
+    "ca": "Compararem fotos i vídeos amb còpies exactes de la biblioteca de Fotos d’aquest Mac, inclosos els recursos d’iCloud que permeta consultar. No s’importarà ni s’esborrarà res.\n\nPer comprovar originals que només són a iCloud, pots permetre’n la descàrrega. Pot consumir temps, dades i espai al Mac. Els casos que no puguem llegir quedaran pendents. Les versions editades o recomprimides poden semblar iguals sense ser còpies exactes.",
+    "es": "Compararemos fotos y vídeos con copias exactas de la biblioteca de Fotos de este Mac, incluidos los recursos de iCloud que permita consultar. No se importará ni se borrará nada.\n\nPara comprobar originales que solo están en iCloud, puedes permitir su descarga. Puede consumir tiempo, datos y espacio en el Mac. Lo que no podamos leer quedará pendiente. Las versiones editadas o recomprimidas pueden parecer iguales sin ser copias exactas.",
+    "en": "We will compare photos and videos against exact copies in this Mac’s Photos library, including accessible iCloud resources. Nothing will be imported or deleted.\n\nYou can allow downloads to check originals stored only in iCloud. This may use time, data and Mac storage. Items we cannot read remain unresolved. Edited or recompressed versions may look the same without being exact copies."
+  },
+  "Compararem localment les fotos estàtiques i les seues resolucions. Les còpies exactes ja estan deduplicades. Les semblances es proposaran per confirmar: cap selecció canvia durant l’anàlisi. Vídeos, animacions i casos no compatibles continuen separats. Pots pausar i reprendre la cerca. No s’accedeix a Fotos ni a iCloud.": {
+    "ca": "Compararem localment les fotos estàtiques i les seues resolucions. Les còpies exactes ja estan deduplicades. Les semblances es proposaran per confirmar: cap selecció canvia durant l’anàlisi. Vídeos, animacions i casos no compatibles continuen separats. Pots pausar i reprendre la cerca. No s’accedeix a Fotos ni a iCloud.",
+    "es": "Compararemos localmente las fotos estáticas y sus resoluciones. Las copias exactas ya están deduplicadas. Las similitudes se propondrán para confirmar: ninguna selección cambia durante el análisis. Los vídeos, animaciones y formatos no compatibles siguen separados. Puedes pausar y reanudar la búsqueda. No se accede a Fotos ni a iCloud.",
+    "en": "We will compare still photos and their resolutions locally. Exact copies are already deduplicated. Similarities will be proposed for confirmation: no selections change during analysis. Videos, animations and unsupported formats remain separate. You can pause and resume the search. Photos and iCloud are not accessed."
+  },
+  "Comprovació del {0} · {1} {2}Comparem còpies exactes; una versió editada o recomprimida pot existir a Fotos.": {
+    "ca": "Comprovació del {0} · {1} {2}Comparem còpies exactes; una versió editada o recomprimida pot existir a Fotos.",
+    "es": "Comprobación del {0} · {1} {2}Comparamos copias exactas; puede existir una versión editada o recomprimida en Fotos.",
+    "en": "Checked on {0} · {1} {2}We compare exact copies; an edited or recompressed version may exist in Photos."
+  },
+  "Comprovació visual amb dades inventades": {
+    "ca": "Comprovació visual amb dades inventades",
+    "es": "Comprobación visual con datos ficticios",
+    "en": "Visual check with synthetic data"
+  },
+  "Comprovant Fotos i la disponibilitat dels originals · {0} / {1}": {
+    "ca": "Comprovant Fotos i la disponibilitat dels originals · {0} / {1}",
+    "es": "Comprobando Fotos y la disponibilidad de los originales · {0} / {1}",
+    "en": "Checking Photos and original availability · {0} / {1}"
+  },
+  "Comprovants de conservació": {
+    "ca": "Comprovants de conservació",
+    "es": "Comprobantes de conservación",
+    "en": "Preservation receipts"
+  },
+  "Comprovar duplicats": {
+    "ca": "Comprovar duplicats",
+    "es": "Comprobar duplicados",
+    "en": "Check duplicates"
+  },
+  "Comprovar la selecció amb Fotos": {
+    "ca": "Comprovar la selecció amb Fotos",
+    "es": "Comprobar la selección con Fotos",
+    "en": "Check selection against Photos"
+  },
+  "Confirmar aquesta versió · Següent": {
+    "ca": "Confirmar aquesta versió · Següent",
+    "es": "Confirmar esta versión · Siguiente",
+    "en": "Confirm this version · Next"
+  },
+  "Conflicte: revisa el grup": {
+    "ca": "Conflicte: revisa el grup",
+    "es": "Conflicto: revisa el grupo",
+    "en": "Conflict: review this group"
+  },
+  "Conservar a Fotos": {
+    "ca": "Conservar a Fotos",
+    "es": "Conservar en Fotos",
+    "en": "Keep in Photos"
+  },
+  "Continuar treballant": {
+    "ca": "Continuar treballant",
+    "es": "Seguir trabajando",
+    "en": "Keep working"
+  },
+  "Contrasenya de la còpia xifrada de Finder": {
+    "ca": "Contrasenya de la còpia xifrada de Finder",
+    "es": "Contraseña de la copia cifrada de Finder",
+    "en": "Encrypted Finder backup password"
+  },
+  "Criteri…": {
+    "ca": "Criteri…",
+    "es": "Criterio…",
+    "en": "Criteria…"
+  },
+  "Cua acabada · {0} elements": {
+    "ca": "Cua acabada · {0} elements",
+    "es": "Cola terminada · {0} elementos",
+    "en": "Queue complete · {0} items"
+  },
+  "Còpia a Fotos": {
+    "ca": "Còpia a Fotos",
+    "es": "Copia en Fotos",
+    "en": "Copy in Photos"
+  },
+  "Còpia de l’iPhone": {
+    "ca": "Còpia de l’iPhone",
+    "es": "Copia del iPhone",
+    "en": "iPhone backup"
+  },
+  "Còpia en carpeta": {
+    "ca": "Còpia en carpeta",
+    "es": "Copia en carpeta",
+    "en": "Folder copy"
+  },
+  "Còpia exacta a Fotos": {
+    "ca": "Còpia exacta a Fotos",
+    "es": "Copia exacta en Fotos",
+    "en": "Exact copy in Photos"
+  },
+  "Còpies guardades": {
+    "ca": "Còpies guardades",
+    "es": "Copias guardadas",
+    "en": "Saved copies"
+  },
+  "Còpies verificades: {0} · noves: {1} · ja existents: {2}. Comprovants guardats; originals conservats.": {
+    "ca": "Còpies verificades: {0} · noves: {1} · ja existents: {2}. Comprovants guardats; originals conservats.",
+    "es": "Copias verificadas: {0} · nuevas: {1} · ya existentes: {2}. Comprobantes guardados; originales conservados.",
+    "en": "Verified copies: {0} · new: {1} · existing: {2}. Receipts saved; originals kept."
+  },
+  "D · Dubte": {
+    "ca": "D · Dubte",
+    "es": "D · Duda",
+    "en": "D · Unsure"
+  },
+  "De {0} a {1} en la vista actual: {2} pendents passaran a «No conservar». Conservar i Dubte es mantenen. Pots desfer el lot; no s’esborra res.": {
+    "ca": "De {0} a {1} en la vista actual: {2} pendents passaran a «No conservar». Conservar i Dubte es mantenen. Pots desfer el lot; no s’esborra res.",
+    "es": "Del {0} al {1} en la vista actual: {2} pendientes pasarán a «No conservar». Conservar y Duda se mantienen. Puedes deshacer el lote; no se borra nada.",
+    "en": "From {0} to {1} in this view: {2} pending items will become “Do not keep”. Keep and Unsure decisions remain. You can undo the batch; nothing is deleted."
+  },
+  "Decisió i punt de represa guardats.": {
+    "ca": "Decisió i punt de represa guardats.",
+    "es": "Decisión y punto de reanudación guardados.",
+    "en": "Decision and resume point saved."
+  },
+  "Desactivar IA": {
+    "ca": "Desactivar IA",
+    "es": "Desactivar IA",
+    "en": "Disable AI"
+  },
+  "Descarrega aproximadament 3,1 GB de pesos fixats i verificats per SHA-256 des de Hugging Face. Cal Apple Silicon i l’entorn MLX revisat; la inferència es limita a 6 GiB de memòria del model. La disponibilitat real depén de la memòria lliure.\n\nPots pausar i reprendre la descàrrega. No s’envien fotos ni decisions. Consulta la llicència i les condicions del model abans de descarregar.": {
+    "ca": "Descarrega aproximadament 3,1 GB de pesos fixats i verificats per SHA-256 des de Hugging Face. Cal Apple Silicon i l’entorn MLX revisat; la inferència es limita a 6 GiB de memòria del model. La disponibilitat real depén de la memòria lliure.\n\nPots pausar i reprendre la descàrrega. No s’envien fotos ni decisions. Consulta la llicència i les condicions del model abans de descarregar.",
+    "es": "Descarga aproximadamente 3,1 GB de pesos fijados y verificados por SHA-256 desde Hugging Face. Se necesitan Apple Silicon y el entorno MLX revisado; la inferencia se limita a 6 GiB de memoria del modelo. La disponibilidad real depende de la memoria libre.\n\nPuedes pausar y reanudar la descarga. No se envían fotos ni decisiones. Consulta la licencia y las condiciones del modelo antes de descargar.",
+    "en": "Downloads approximately 3.1 GB of pinned, SHA-256-verified weights from Hugging Face. Requires Apple silicon and the reviewed MLX environment; inference is limited to 6 GiB of model memory. Actual availability depends on free memory.\n\nYou can pause and resume the download. No photos or decisions are sent. Read the model’s license and terms before downloading."
+  },
+  "Descarregar model verificat": {
+    "ca": "Descarregar model verificat",
+    "es": "Descargar modelo verificado",
+    "en": "Download verified model"
+  },
+  "Descàrregues permeses en aquesta comprovació": {
+    "ca": "Descàrregues permeses en aquesta comprovació",
+    "es": "Descargas permitidas en esta comprobación",
+    "en": "Downloads allowed for this check"
+  },
+  "Desmarca el que no vulgues guardar. «Guardar a Fotos» revisarà duplicats i et mostrarà un pla abans d’importar. Pots guardar per sessions i continuar després; els comprovants ja verificats s’exclouen del següent lot per defecte.": {
+    "ca": "Desmarca el que no vulgues guardar. «Guardar a Fotos» revisarà duplicats i et mostrarà un pla abans d’importar. Pots guardar per sessions i continuar després; els comprovants ja verificats s’exclouen del següent lot per defecte.",
+    "es": "Desmarca lo que no quieras guardar. «Guardar en Fotos» comprobará duplicados y mostrará un plan antes de importar. Puedes guardar por sesiones y continuar después; los comprobantes ya verificados se excluyen del siguiente lote por defecto.",
+    "en": "Deselect anything you do not want to save. “Save to Photos” checks duplicates and shows a plan before importing. You can save in sessions and continue later; previously verified receipts are excluded from the next batch by default."
+  },
+  "Disponibles verificats. Les referències absents o excloses continuen indicades.": {
+    "ca": "Disponibles verificats. Les referències absents o excloses continuen indicades.",
+    "es": "Disponibles verificados. Las referencias ausentes o excluidas siguen indicadas.",
+    "en": "Available files verified. Missing or excluded references remain listed."
+  },
+  "Doble clic per veure’n un.": {
+    "ca": "Doble clic per veure’n un.",
+    "es": "Haz doble clic para abrirlo.",
+    "en": "Double-click to open."
+  },
+  "Doble clic per veure’n un. Marca «Conservar» per preparar el guardat.": {
+    "ca": "Doble clic per veure’n un. Marca «Conservar» per preparar el guardat.",
+    "es": "Haz doble clic para abrirlo. Marca «Conservar» para preparar el guardado.",
+    "en": "Double-click to open. Mark “Keep” to prepare saving."
+  },
+  "Duplicats: {0} grups · {1} no compatibles · {2} errors · {3} sense comparar per límit. Cap selecció modificada per la cerca.": {
+    "ca": "Duplicats: {0} grups · {1} no compatibles · {2} errors · {3} sense comparar per límit. Cap selecció modificada per la cerca.",
+    "es": "Duplicados: {0} grupos · {1} no compatibles · {2} errores · {3} sin comparar por límite. La búsqueda no ha cambiado ninguna selección.",
+    "en": "Duplicates: {0} groups · {1} unsupported · {2} errors · {3} not compared due to limits. The search did not change any selections."
+  },
+  "Eixir de Wamedia": {
+    "ca": "Eixir de Wamedia",
+    "es": "Salir de Wamedia",
+    "en": "Quit Wamedia"
+  },
+  "El grup resultant supera el límit d’aquesta versió. Els grups i les decisions es mantenen separats.": {
+    "ca": "El grup resultant supera el límit d’aquesta versió. Els grups i les decisions es mantenen separats.",
+    "es": "El grupo resultante supera el límite de esta versión. Los grupos y las decisiones se mantienen separados.",
+    "en": "The resulting group exceeds this version’s limit. Groups and decisions remain separate."
+  },
+  "El guardat s’ha aturat. El registre conserva les operacions pendents per evitar imports duplicats.": {
+    "ca": "El guardat s’ha aturat. El registre conserva les operacions pendents per evitar imports duplicats.",
+    "es": "El guardado se ha detenido. El registro conserva las operaciones pendientes para evitar importaciones duplicadas.",
+    "en": "Saving stopped. Pending operations remain recorded to prevent duplicate imports."
+  },
+  "El model pot confondre records amb memes. Només s’amaguen en la galeria; continuen a Suggeriments d’IA i no compten com a revisats. Conservar i Dubte es mantenen visibles. La cua ràpida en curs no canvia.": {
+    "ca": "El model pot confondre records amb memes. Només s’amaguen en la galeria; continuen a Suggeriments d’IA i no compten com a revisats. Conservar i Dubte es mantenen visibles. La cua ràpida en curs no canvia.",
+    "es": "El modelo puede confundir recuerdos con memes. Solo se ocultan en la galería; siguen en Sugerencias de IA y no cuentan como revisados. Conservar y Duda siguen visibles. La cola rápida en curso no cambia.",
+    "en": "The model may mistake memories for memes. Suggestions are only hidden in the gallery; they remain in AI Suggestions and do not count as reviewed. Keep and Unsure items stay visible. The current quick-review queue does not change."
+  },
+  "El procés s’ha aturat de manera segura.": {
+    "ca": "El procés s’ha aturat de manera segura.",
+    "es": "El proceso se ha detenido de forma segura.",
+    "en": "The process stopped safely."
+  },
+  "El procés s’ha aturat. Els fitxers verificats es conserven. Torna a seleccionar l’arxiu per reprendre.": {
+    "ca": "El procés s’ha aturat. Els fitxers verificats es conserven. Torna a seleccionar l’arxiu per reprendre.",
+    "es": "El proceso se ha detenido. Los archivos verificados se conservan. Vuelve a seleccionar el archivo para reanudar.",
+    "en": "The process stopped. Verified files are kept. Select the archive again to resume."
+  },
+  "Element no disponible": {
+    "ca": "Element no disponible",
+    "es": "Elemento no disponible",
+    "en": "Item unavailable"
+  },
+  "Els grups han canviat. Obri de nou «Veure grups» i revisa les variants abans d’unir-los.": {
+    "ca": "Els grups han canviat. Obri de nou «Veure grups» i revisa les variants abans d’unir-los.",
+    "es": "Los grupos han cambiado. Abre de nuevo «Ver grupos» y revisa las variantes antes de unirlos.",
+    "en": "The groups have changed. Open “View groups” again and review the variants before merging."
+  },
+  "Els originals es conserven. Tu tries què vols guardar i on.": {
+    "ca": "Els originals es conserven. Tu tries què vols guardar i on.",
+    "es": "Se conservan los originales. Tú eliges qué guardar y dónde.",
+    "en": "Originals are kept. You choose what to save and where."
+  },
+  "Els pendents no són absències demostrades. ": {
+    "ca": "Els pendents no són absències demostrades. ",
+    "es": "Los pendientes no son ausencias demostradas. ",
+    "en": "Unresolved items are not proven absent. "
+  },
+  "Encara no hi ha cap guardat verificat per a aquest arxiu.": {
+    "ca": "Encara no hi ha cap guardat verificat per a aquest arxiu.",
+    "es": "Todavía no hay ningún guardado verificado para este archivo.",
+    "en": "There are no verified saves for this archive yet."
+  },
+  "Encara no sabem si aquests fitxers són a Fotos. Prem «Comparar amb Fotos» i permet els originals d’iCloud per comprovar-los.": {
+    "ca": "Encara no sabem si aquests fitxers són a Fotos. Prem «Comparar amb Fotos» i permet els originals d’iCloud per comprovar-los.",
+    "es": "Todavía no sabemos si estos archivos están en Fotos. Pulsa «Comparar con Fotos» y permite los originales de iCloud para comprobarlos.",
+    "en": "We do not yet know whether these files are in Photos. Choose “Compare with Photos” and allow iCloud originals to check them."
+  },
+  "Entés": {
+    "ca": "Entés",
+    "es": "Entendido",
+    "en": "OK"
+  },
+  "Error: continua pendent": {
+    "ca": "Error: continua pendent",
+    "es": "Error: sigue pendiente",
+    "en": "Error: still pending"
+  },
+  "Es crearà un arxiu nou sense alterar els anteriors.": {
+    "ca": "Es crearà un arxiu nou sense alterar els anteriors.",
+    "es": "Se creará un archivo nuevo sin alterar los anteriores.",
+    "en": "A new archive will be created without changing existing archives."
+  },
+  "Es desxifren temporalment l’índex i la base de WhatsApp per trobar els adjunts. No s’exporten missatges. Si reprens, els fitxers verificats es rellegeixen però no es tornen a copiar.": {
+    "ca": "Es desxifren temporalment l’índex i la base de WhatsApp per trobar els adjunts. No s’exporten missatges. Si reprens, els fitxers verificats es rellegeixen però no es tornen a copiar.",
+    "es": "Se descifran temporalmente el índice y la base de WhatsApp para encontrar los adjuntos. No se exportan mensajes. Al reanudar se releen los archivos verificados, pero no se vuelven a copiar.",
+    "en": "The index and WhatsApp database are temporarily decrypted to find attachments. Messages are not exported. On resume, verified files are reread but not copied again."
+  },
+  "Es pot importar": {
+    "ca": "Es pot importar",
+    "es": "Se puede importar",
+    "en": "Ready to import"
+  },
+  "Esperant el permís de Fotos, si macOS el demana…": {
+    "ca": "Esperant el permís de Fotos, si macOS el demana…",
+    "es": "Esperando el permiso de Fotos, si macOS lo solicita…",
+    "en": "Waiting for Photos permission if macOS requests it…"
+  },
+  "Etiqueta incorrecta": {
+    "ca": "Etiqueta incorrecta",
+    "es": "Etiqueta incorrecta",
+    "en": "Incorrect label"
+  },
+  "Exportació completada i verificada.": {
+    "ca": "Exportació completada i verificada.",
+    "es": "Exportación completada y verificada.",
+    "en": "Export completed and verified."
+  },
+  "Exportació parcial: hi ha fitxers fallits. Pots reintentar-los.": {
+    "ca": "Exportació parcial: hi ha fitxers fallits. Pots reintentar-los.",
+    "es": "Exportación parcial: hay archivos fallidos. Puedes reintentarlos.",
+    "en": "Partial export: some files failed. You can retry them."
+  },
+  "Exportar i verificar": {
+    "ca": "Exportar i verificar",
+    "es": "Exportar y verificar",
+    "en": "Export and verify"
+  },
+  "Exportar i verificar {0}": {
+    "ca": "Exportar i verificar {0}",
+    "es": "Exportar y verificar {0}",
+    "en": "Export and verify {0}"
+  },
+  "Extraient i verificant": {
+    "ca": "Extraient i verificant",
+    "es": "Extrayendo y verificando",
+    "en": "Extracting and verifying"
+  },
+  "Extraient i verificant. Pots pausar; els fitxers verificats es conservaran.": {
+    "ca": "Extraient i verificant. Pots pausar; els fitxers verificats es conservaran.",
+    "es": "Extrayendo y verificando. Puedes pausar; los archivos verificados se conservarán.",
+    "en": "Extracting and verifying. You can pause; verified files will be kept."
+  },
+  "Extraure de WhatsApp": {
+    "ca": "Extraure de WhatsApp",
+    "es": "Extraer de WhatsApp",
+    "en": "Extract from WhatsApp"
+  },
+  "Falta el model revisat en aquest entorn. La revisió manual continua disponible.": {
+    "ca": "Falta el model revisat en aquest entorn. La revisió manual continua disponible.",
+    "es": "Falta el modelo revisado en este entorno. La revisión manual sigue disponible.",
+    "en": "The reviewed model is missing from this environment. Manual review remains available."
+  },
+  "Fins a {0} elements de la vista actual. Els resultats són suggeriments experimentals i es guarden al Mac. Pots pausar; els resultats acabats es conserven. No es modifica cap decisió ni fitxer.": {
+    "ca": "Fins a {0} elements de la vista actual. Els resultats són suggeriments experimentals i es guarden al Mac. Pots pausar; els resultats acabats es conserven. No es modifica cap decisió ni fitxer.",
+    "es": "Hasta {0} elementos de la vista actual. Los resultados son sugerencias experimentales y se guardan en el Mac. Puedes pausar; se conservan los resultados terminados. No se modifica ninguna decisión ni archivo.",
+    "en": "Up to {0} items from the current view. Results are experimental suggestions saved on your Mac. You can pause; completed results are kept. No decisions or files are changed."
+  },
+  "Foto ": {
+    "ca": "Foto ",
+    "es": "Foto ",
+    "en": "Photo "
+  },
+  "Foto {0}": {
+    "ca": "Foto {0}",
+    "es": "Foto {0}",
+    "en": "Photo {0}"
+  },
+  "Fotos ha guardat un element, però encara no s’ha pogut verificar. No el reimportarem a cegues.": {
+    "ca": "Fotos ha guardat un element, però encara no s’ha pogut verificar. No el reimportarem a cegues.",
+    "es": "Fotos ha guardado un elemento, pero todavía no se ha podido verificar. No lo reimportaremos a ciegas.",
+    "en": "Photos saved an item, but it has not yet been verified. We will not blindly reimport it."
+  },
+  "Fotos ha notificat canvis durant la lectura": {
+    "ca": "Fotos ha notificat canvis durant la lectura",
+    "es": "Fotos ha notificado cambios durante la lectura",
+    "en": "Photos reported changes during the scan"
+  },
+  "Fotos, vídeos i GIF de fins a 8 GiB. Les absències i exclusions queden indicades. Una còpia verificada encara no és una segona còpia independent.": {
+    "ca": "Fotos, vídeos i GIF de fins a 8 GiB. Les absències i exclusions queden indicades. Una còpia verificada encara no és una segona còpia independent.",
+    "es": "Fotos, vídeos y GIF de hasta 8 GiB. Las ausencias y exclusiones quedan indicadas. Una copia verificada todavía no es una segunda copia independiente.",
+    "en": "Photos, videos and GIFs up to 8 GiB. Missing and excluded items remain listed. One verified copy is not yet a second independent copy."
+  },
+  "Fotos: {0} / {1} processats. Verificant cada còpia…": {
+    "ca": "Fotos: {0} / {1} processats. Verificant cada còpia…",
+    "es": "Fotos: {0} / {1} procesados. Verificando cada copia…",
+    "en": "Photos: {0} / {1} processed. Verifying each copy…"
+  },
+  "Fotos: {0} còpies verificades · {1} sense resoldre. Comprovants guardats; originals conservats.": {
+    "ca": "Fotos: {0} còpies verificades · {1} sense resoldre. Comprovants guardats; originals conservats.",
+    "es": "Fotos: {0} copias verificadas · {1} sin resolver. Comprobantes guardados; originales conservados.",
+    "en": "Photos: {0} verified copies · {1} unresolved. Receipts saved; originals kept."
+  },
+  "Galeria · Esc": {
+    "ca": "Galeria · Esc",
+    "es": "Galería · Esc",
+    "en": "Gallery · Esc"
+  },
+  "Grup confirmat": {
+    "ca": "Grup confirmat",
+    "es": "Grupo confirmado",
+    "en": "Group confirmed"
+  },
+  "Grup confirmat · Següent": {
+    "ca": "Grup confirmat · Següent",
+    "es": "Grupo confirmado · Siguiente",
+    "en": "Group confirmed · Next"
+  },
+  "Grup següent →": {
+    "ca": "Grup següent →",
+    "es": "Grupo siguiente →",
+    "en": "Next group →"
+  },
+  "Grup {0} · ": {
+    "ca": "Grup {0} · ",
+    "es": "Grupo {0} · ",
+    "en": "Group {0} · "
+  },
+  "Grup {0} · {1} còpies · {2}": {
+    "ca": "Grup {0} · {1} còpies · {2}",
+    "es": "Grupo {0} · {1} copias · {2}",
+    "en": "Group {0} · {1} copies · {2}"
+  },
+  "Grup {0} · {1} × {2}": {
+    "ca": "Grup {0} · {1} × {2}",
+    "es": "Grupo {0} · {1} × {2}",
+    "en": "Group {0} · {1} × {2}"
+  },
+  "Guardant a Fotos i verificant cada original…": {
+    "ca": "Guardant a Fotos i verificant cada original…",
+    "es": "Guardando en Fotos y verificando cada original…",
+    "en": "Saving to Photos and verifying each original…"
+  },
+  "Guardar en una carpeta…": {
+    "ca": "Guardar en una carpeta…",
+    "es": "Guardar en una carpeta…",
+    "en": "Save to a folder…"
+  },
+  "Guardar i verificar": {
+    "ca": "Guardar i verificar",
+    "es": "Guardar y verificar",
+    "en": "Save and verify"
+  },
+  "Guardar la selecció en aquesta carpeta?": {
+    "ca": "Guardar la selecció en aquesta carpeta?",
+    "es": "¿Guardar la selección en esta carpeta?",
+    "en": "Save the selection to this folder?"
+  },
+  "Guardat a Fotos": {
+    "ca": "Guardat a Fotos",
+    "es": "Guardado en Fotos",
+    "en": "Saved to Photos"
+  },
+  "Has arribat al final dels grups": {
+    "ca": "Has arribat al final dels grups",
+    "es": "Has llegado al final de los grupos",
+    "en": "You have reached the last group"
+  },
+  "Has revisat aquest tram?": {
+    "ca": "Has revisat aquest tram?",
+    "es": "¿Has revisado este tramo?",
+    "en": "Have you reviewed this range?"
+  },
+  "Hi ha un grup amb decisions contradictòries. Revisa’l en «Dubte» abans de guardar; les marques anteriors es conserven.": {
+    "ca": "Hi ha un grup amb decisions contradictòries. Revisa’l en «Dubte» abans de guardar; les marques anteriors es conserven.",
+    "es": "Hay un grupo con decisiones contradictorias. Revísalo en «Duda» antes de guardar; las marcas anteriores se conservan.",
+    "en": "A group has conflicting decisions. Review it in “Unsure” before saving; previous choices are kept."
+  },
+  "Hi ha una operació en curs": {
+    "ca": "Hi ha una operació en curs",
+    "es": "Hay una operación en curso",
+    "en": "An operation is in progress"
+  },
+  "IA aturada: {0}. Les decisions es conserven.": {
+    "ca": "IA aturada: {0}. Les decisions es conserven.",
+    "es": "IA detenida: {0}. Las decisiones se conservan.",
+    "en": "AI stopped: {0}. Your decisions are kept."
+  },
+  "IA experimental": {
+    "ca": "IA experimental",
+    "es": "IA experimental",
+    "en": "Experimental AI"
+  },
+  "IA experimental · {0} analitzats · {1} errors · {2} no compatibles · {3} possibles memes · {4} ocults · cap decisió automàtica": {
+    "ca": "IA experimental · {0} analitzats · {1} errors · {2} no compatibles · {3} possibles memes · {4} ocults · cap decisió automàtica",
+    "es": "IA experimental · {0} analizados · {1} errores · {2} no compatibles · {3} posibles memes · {4} ocultos · ninguna decisión automática",
+    "en": "Experimental AI · {0} analyzed · {1} errors · {2} unsupported · {3} possible memes · {4} hidden · no automatic decisions"
+  },
+  "IA local experimental activada": {
+    "ca": "IA local experimental activada",
+    "es": "IA local experimental activada",
+    "en": "Experimental local AI enabled"
+  },
+  "IA local · {0} / {1} · pots continuar revisant": {
+    "ca": "IA local · {0} / {1} · pots continuar revisant",
+    "es": "IA local · {0} / {1} · puedes seguir revisando",
+    "en": "Local AI · {0} / {1} · you can keep reviewing"
+  },
+  "IA local…": {
+    "ca": "IA local…",
+    "es": "IA local…",
+    "en": "Local AI…"
+  },
+  "Importar i verificar": {
+    "ca": "Importar i verificar",
+    "es": "Importar y verificar",
+    "en": "Import and verify"
+  },
+  "Incloure originals d’iCloud (permetre descàrregues)": {
+    "ca": "Incloure originals d’iCloud (permetre descàrregues)",
+    "es": "Incluir originales de iCloud (permitir descargas)",
+    "en": "Include iCloud originals (allow downloads)"
+  },
+  "Informe detallat": {
+    "ca": "Informe detallat",
+    "es": "Informe detallado",
+    "en": "Detailed report"
+  },
+  "Iniciant inventari i comprovacions…": {
+    "ca": "Iniciant inventari i comprovacions…",
+    "es": "Iniciando inventario y comprobaciones…",
+    "en": "Starting inventory and checks…"
+  },
+  "Inventari revisat. Tria què vols exportar i prepara el pla.": {
+    "ca": "Inventari revisat. Tria què vols exportar i prepara el pla.",
+    "es": "Inventario revisado. Elige qué exportar y prepara el plan.",
+    "en": "Inventory reviewed. Choose what to export and prepare a plan."
+  },
+  "Inventariant adjunts": {
+    "ca": "Inventariant adjunts",
+    "es": "Inventariando adjuntos",
+    "en": "Inventorying attachments"
+  },
+  "Ja són a Fotos": {
+    "ca": "Ja són a Fotos",
+    "es": "Ya están en Fotos",
+    "en": "Already in Photos"
+  },
+  "Ja és a Fotos": {
+    "ca": "Ja és a Fotos",
+    "es": "Ya está en Fotos",
+    "en": "Already in Photos"
+  },
+  "La biblioteca ha canviat durant la comprovació. Prepara un pla nou.": {
+    "ca": "La biblioteca ha canviat durant la comprovació. Prepara un pla nou.",
+    "es": "La biblioteca ha cambiado durante la comprobación. Prepara un plan nuevo.",
+    "en": "The library changed during the check. Prepare a new plan."
+  },
+  "La comparació no importa ni esborra. Els originals només a iCloud poden quedar sense comprovar.": {
+    "ca": "La comparació no importa ni esborra. Els originals només a iCloud poden quedar sense comprovar.",
+    "es": "La comparación no importa ni borra. Los originales que solo están en iCloud pueden quedar sin comprobar.",
+    "en": "Comparison does not import or delete anything. Originals stored only in iCloud may remain unchecked."
+  },
+  "La contrasenya de la còpia no és correcta.": {
+    "ca": "La contrasenya de la còpia no és correcta.",
+    "es": "La contraseña de la copia no es correcta.",
+    "en": "The backup password is incorrect."
+  },
+  "La còpia seleccionada no coincideix amb l’arxiu. Tria la mateixa còpia original.": {
+    "ca": "La còpia seleccionada no coincideix amb l’arxiu. Tria la mateixa còpia original.",
+    "es": "La copia seleccionada no coincide con el archivo. Elige la misma copia original.",
+    "en": "The selected backup does not match the archive. Choose the same original backup."
+  },
+  "La prova IA s’ha aturat; les decisions no han canviat. La IA continua sent experimental.": {
+    "ca": "La prova IA s’ha aturat; les decisions no han canviat. La IA continua sent experimental.",
+    "es": "La prueba de IA se ha detenido; las decisiones no han cambiado. La IA sigue siendo experimental.",
+    "en": "The AI experiment stopped; decisions have not changed. AI remains experimental."
+  },
+  "Lectura finalitzada amb cobertura incompleta: ": {
+    "ca": "Lectura finalitzada amb cobertura incompleta: ",
+    "es": "Lectura terminada con cobertura incompleta: ",
+    "en": "Scan finished with incomplete coverage: "
+  },
+  "Llegint els arxius locals…": {
+    "ca": "Llegint els arxius locals…",
+    "es": "Leyendo los archivos locales…",
+    "en": "Reading local archives…"
+  },
+  "Llegint i verificant la còpia…": {
+    "ca": "Llegint i verificant la còpia…",
+    "es": "Leyendo y verificando la copia…",
+    "en": "Reading and verifying the backup…"
+  },
+  "Llegint l’índex de la còpia": {
+    "ca": "Llegint l’índex de la còpia",
+    "es": "Leyendo el índice de la copia",
+    "en": "Reading the backup index"
+  },
+  "Llegir còpia / reprendre": {
+    "ca": "Llegir còpia / reprendre",
+    "es": "Leer copia / reanudar",
+    "en": "Read backup / resume"
+  },
+  "Llegir la còpia": {
+    "ca": "Llegir la còpia",
+    "es": "Leer la copia",
+    "en": "Read the backup"
+  },
+  "Llegits: {0} · Originals d’iCloud llegits: {1} · {2}. El que no es puga llegir quedarà pendent.": {
+    "ca": "Llegits: {0} · Originals d’iCloud llegits: {1} · {2}. El que no es puga llegir quedarà pendent.",
+    "es": "Leídos: {0} · Originales de iCloud leídos: {1} · {2}. Lo que no se pueda leer quedará pendiente.",
+    "en": "Read: {0} · iCloud originals read: {1} · {2}. Unreadable items remain unresolved."
+  },
+  "Llicència i fitxa del model": {
+    "ca": "Llicència i fitxa del model",
+    "es": "Licencia y ficha del modelo",
+    "en": "Model license and details"
+  },
+  "Lot de 1.000": {
+    "ca": "Lot de 1.000",
+    "es": "Lote de 1.000",
+    "en": "Batch of 1,000"
+  },
+  "Lot de 10": {
+    "ca": "Lot de 10",
+    "es": "Lote de 10",
+    "en": "Batch of 10"
+  },
+  "Lot de 100": {
+    "ca": "Lot de 100",
+    "es": "Lote de 100",
+    "en": "Batch of 100"
+  },
+  "Lot verificat": {
+    "ca": "Lot verificat",
+    "es": "Lote verificado",
+    "en": "Batch verified"
+  },
+  "Lot verificat. Encara queden pendents; pots reprendre.": {
+    "ca": "Lot verificat. Encara queden pendents; pots reprendre.",
+    "es": "Lote verificado. Quedan pendientes; puedes reanudar.",
+    "en": "Batch verified. Pending items remain; you can resume."
+  },
+  "Mantindre separades": {
+    "ca": "Mantindre separades",
+    "es": "Mantener separadas",
+    "en": "Keep separate"
+  },
+  "Marca «Conservar» i tria Fotos o una carpeta. Revisa el pla abans de guardar.": {
+    "ca": "Marca «Conservar» i tria Fotos o una carpeta. Revisa el pla abans de guardar.",
+    "es": "Marca «Conservar» y elige Fotos o una carpeta. Revisa el plan antes de guardar.",
+    "en": "Mark “Keep” and choose Photos or a folder. Review the plan before saving."
+  },
+  "Model local opcional · Qwen3.5-4B": {
+    "ca": "Model local opcional · Qwen3.5-4B",
+    "es": "Modelo local opcional · Qwen3.5-4B",
+    "en": "Optional local model · Qwen3.5-4B"
+  },
+  "Model…": {
+    "ca": "Model…",
+    "es": "Modelo…",
+    "en": "Model…"
+  },
+  "Mostrar al Finder": {
+    "ca": "Mostrar al Finder",
+    "es": "Mostrar en Finder",
+    "en": "Show in Finder"
+  },
+  "Mostrar registres locals": {
+    "ca": "Mostrar registres locals",
+    "es": "Mostrar registros locales",
+    "en": "Show local records"
+  },
+  "Motiu suggerit": {
+    "ca": "Motiu del model (idioma original)",
+    "es": "Motivo del modelo (idioma original)",
+    "en": "Model reason (original language)"
+  },
+  "Més recent": {
+    "ca": "Més recent",
+    "es": "Más reciente",
+    "en": "Most recent"
+  },
+  "N · No conservar": {
+    "ca": "N · No conservar",
+    "es": "N · No conservar",
+    "en": "N · Do not keep"
+  },
+  "No conservar": {
+    "ca": "No conservar",
+    "es": "No conservar",
+    "en": "Do not keep"
+  },
+  "No conservar — no s’esborra res": {
+    "ca": "No conservar — no s’esborra res",
+    "es": "No conservar — no se borra nada",
+    "en": "Do not keep — nothing is deleted"
+  },
+  "No disponible": {
+    "ca": "No disponible",
+    "es": "No disponible",
+    "en": "Unavailable"
+  },
+  "No hi ha cap decisió per desfer.": {
+    "ca": "No hi ha cap decisió per desfer.",
+    "es": "No hay ninguna decisión que deshacer.",
+    "en": "There are no decisions to undo."
+  },
+  "No hi ha fitxers en aquest pla. Pots pausar i comparar l’arxiu amb Fotos.": {
+    "ca": "No hi ha fitxers en aquest pla. Pots pausar i comparar l’arxiu amb Fotos.",
+    "es": "No hay archivos en este plan. Puedes pausar y comparar el archivo con Fotos.",
+    "en": "There are no files in this plan. You can pause and compare the archive with Photos."
+  },
+  "No hi ha fitxers sense còpia exacta comprovada en aquesta vista. Revisa «Pendents de comprovar» o actualitza la comparació amb Fotos.": {
+    "ca": "No hi ha fitxers sense còpia exacta comprovada en aquesta vista. Revisa «Pendents de comprovar» o actualitza la comparació amb Fotos.",
+    "es": "No hay archivos con ausencia de copia exacta comprobada en esta vista. Revisa «Pendientes de comprobar» o actualiza la comparación con Fotos.",
+    "en": "No files in this view have a verified absence of an exact copy. Check “Unresolved” or update the Photos comparison."
+  },
+  "No hi ha grups pendents o confirmats": {
+    "ca": "No hi ha grups pendents o confirmats",
+    "es": "No hay grupos pendientes o confirmados",
+    "en": "There are no pending or confirmed groups"
+  },
+  "No hi ha imatges pendents sense analitzar en aquesta vista. Els formats no compatibles continuen revisables manualment.": {
+    "ca": "No hi ha imatges pendents sense analitzar en aquesta vista. Els formats no compatibles continuen revisables manualment.",
+    "es": "No hay imágenes pendientes de analizar en esta vista. Los formatos no compatibles se pueden seguir revisando manualmente.",
+    "en": "There are no unanalyzed pending images in this view. Unsupported formats can still be reviewed manually."
+  },
+  "No hi ha seleccionats pendents per a aquest destí. Pots revalidar els comprovants desmarcant l’opció de pendents.": {
+    "ca": "No hi ha seleccionats pendents per a aquest destí. Pots revalidar els comprovants desmarcant l’opció de pendents.",
+    "es": "No hay seleccionados pendientes para este destino. Puedes revalidar los comprobantes desmarcando la opción de pendientes.",
+    "en": "There are no pending selected items for this destination. Deselect the pending-only option to revalidate receipts."
+  },
+  "No s’ha importat res: falten originals per comprovar. Pots autoritzar iCloud i repetir la comprovació, o guardar en una carpeta.": {
+    "ca": "No s’ha importat res: falten originals per comprovar. Pots autoritzar iCloud i repetir la comprovació, o guardar en una carpeta.",
+    "es": "No se ha importado nada: quedan originales por comprobar. Puedes permitir iCloud y repetir la comprobación, o guardar en una carpeta.",
+    "en": "Nothing was imported: some originals remain unchecked. You can allow iCloud and check again, or save to a folder."
+  },
+  "No s’ha pogut iniciar el motor. Revisa la instal·lació de Wamedia.": {
+    "ca": "No s’ha pogut iniciar el motor. Revisa la instal·lació de Wamedia.",
+    "es": "No se ha podido iniciar el motor. Revisa la instalación de Wamedia.",
+    "en": "The engine could not start. Check your Wamedia installation."
+  },
+  "No s’ha pogut iniciar la prova IA.": {
+    "ca": "No s’ha pogut iniciar la prova IA.",
+    "es": "No se ha podido iniciar la prueba de IA.",
+    "en": "The AI experiment could not start."
+  },
+  "No s’ha pogut llegir l’informe guardat. Pots crear una comparació nova.": {
+    "ca": "No s’ha pogut llegir l’informe guardat. Pots crear una comparació nova.",
+    "es": "No se ha podido leer el informe guardado. Puedes crear una comparación nueva.",
+    "en": "The saved report could not be read. You can create a new comparison."
+  },
+  "No s’ha pogut preparar la comparació.": {
+    "ca": "No s’ha pogut preparar la comparació.",
+    "es": "No se ha podido preparar la comparación.",
+    "en": "The comparison could not be prepared."
+  },
+  "Només seleccionats sense comprovant verificat a Fotos": {
+    "ca": "Només seleccionats sense comprovant verificat a Fotos",
+    "es": "Solo seleccionados sin comprobante verificado en Fotos",
+    "en": "Only selected items without a verified Photos receipt"
+  },
+  "Nou arxiu": {
+    "ca": "Nou arxiu",
+    "es": "Nuevo archivo",
+    "en": "New archive"
+  },
+  "Pausant IA; els resultats acabats es conserven.": {
+    "ca": "Pausant IA; els resultats acabats es conserven.",
+    "es": "Pausando IA; los resultados terminados se conservan.",
+    "en": "Pausing AI; completed results are kept."
+  },
+  "Pausant i netejant els temporals…": {
+    "ca": "Pausant i netejant els temporals…",
+    "es": "Pausando y limpiando los temporales…",
+    "en": "Pausing and cleaning up temporary files…"
+  },
+  "Pausant. Si Fotos està guardant un element, esperarem que acabe; no es repetirà a cegues.": {
+    "ca": "Pausant. Si Fotos està guardant un element, esperarem que acabe; no es repetirà a cegues.",
+    "es": "Pausando. Si Fotos está guardando un elemento, esperaremos a que termine; no se repetirá a ciegas.",
+    "en": "Pausing. If Photos is saving an item, we will wait for it to finish; it will not be blindly repeated."
+  },
+  "Pausar IA": {
+    "ca": "Pausar IA",
+    "es": "Pausar IA",
+    "en": "Pause AI"
+  },
+  "Pausar conserva els fitxers verificats i neteja els temporals de l’extracció.": {
+    "ca": "Pausar conserva els fitxers verificats i neteja els temporals de l’extracció.",
+    "es": "Pausar conserva los archivos verificados y limpia los temporales de extracción.",
+    "en": "Pausing keeps verified files and cleans up extraction temporary files."
+  },
+  "Pausar i eixir": {
+    "ca": "Pausar i eixir",
+    "es": "Pausar y salir",
+    "en": "Pause and quit"
+  },
+  "Pausat. Els fitxers verificats es conserven; pots reprendre aquest arxiu.": {
+    "ca": "Pausat. Els fitxers verificats es conserven; pots reprendre aquest arxiu.",
+    "es": "Pausado. Se conservan los archivos verificados; puedes reanudar este archivo.",
+    "en": "Paused. Verified files are kept; you can resume this archive."
+  },
+  "Pausat. Es conserven els fitxers verificats.": {
+    "ca": "Pausat. Es conserven els fitxers verificats.",
+    "es": "Pausado. Se conservan los archivos verificados.",
+    "en": "Paused. Verified files are kept."
+  },
+  "Pausat. La pròxima comprovació revisarà el que s’haja guardat.": {
+    "ca": "Pausat. La pròxima comprovació revisarà el que s’haja guardat.",
+    "es": "Pausado. La próxima comprobación revisará lo que se haya guardado.",
+    "en": "Paused. The next check will review anything already saved."
+  },
+  "Pausat. No s’ha importat res.": {
+    "ca": "Pausat. No s’ha importat res.",
+    "es": "Pausado. No se ha importado nada.",
+    "en": "Paused. Nothing was imported."
+  },
+  "Pendent de comprovar": {
+    "ca": "Pendent de comprovar",
+    "es": "Pendiente de comprobar",
+    "en": "Unresolved"
+  },
+  "Pendent de reconciliar": {
+    "ca": "Pendent de reconciliar",
+    "es": "Pendiente de reconciliar",
+    "en": "Awaiting reconciliation"
+  },
+  "Pendents de comprovar": {
+    "ca": "Pendents de comprovar",
+    "es": "Pendientes de comprobar",
+    "en": "Unresolved"
+  },
+  "Pendents de revisar": {
+    "ca": "Pendents de revisar",
+    "es": "Pendientes de revisar",
+    "en": "Awaiting review"
+  },
+  "Per conservar": {
+    "ca": "Per conservar",
+    "es": "Para conservar",
+    "en": "To keep"
+  },
+  "Per proposar un grup exigim una diferència mitjana de color de com a màxim 6/255, diferència local de 24/255, diferència de proporció de 0,003 i un patró d’estructura amb com a màxim 3 diferències de 64. Totes les parelles del grup han de complir-ho.\n\nAixò no prova que siguen idèntiques: poden passar desapercebuts canvis menuts. Confirma el grup només després de revisar les variants. Vídeos i animacions no s’agrupen visualment.": {
+    "ca": "Per proposar un grup exigim una diferència mitjana de color de com a màxim 6/255, diferència local de 24/255, diferència de proporció de 0,003 i un patró d’estructura amb com a màxim 3 diferències de 64. Totes les parelles del grup han de complir-ho.\n\nAixò no prova que siguen idèntiques: poden passar desapercebuts canvis menuts. Confirma el grup només després de revisar les variants. Vídeos i animacions no s’agrupen visualment.",
+    "es": "Para proponer un grupo exigimos una diferencia media de color máxima de 6/255, diferencia local de 24/255, diferencia de proporción de 0,003 y un patrón de estructura con un máximo de 3 diferencias de 64. Todas las parejas del grupo deben cumplirlo.\n\nEsto no demuestra que sean idénticas: pueden pasar desapercibidos cambios pequeños. Confirma el grupo solo tras revisar las variantes. Los vídeos y animaciones no se agrupan visualmente.",
+    "en": "To propose a group, we require a mean color difference of at most 6/255, local difference of 24/255, aspect-ratio difference of 0.003, and a structure pattern with at most 3 differences out of 64. Every pair in a group must meet these criteria.\n\nThis does not prove they are identical: small changes may go unnoticed. Confirm a group only after reviewing its variants. Videos and animations are not grouped visually."
+  },
+  "Per revisar (sense coincidència)": {
+    "ca": "Per revisar (sense coincidència)",
+    "es": "Por revisar (sin coincidencia)",
+    "en": "To review (no match)"
+  },
+  "Per triar només fitxers sense còpia exacta, entra en «1. Triar fotos». Pots veure cada imatge amb doble clic.": {
+    "ca": "Per triar només fitxers sense còpia exacta, entra en «1. Triar fotos». Pots veure cada imatge amb doble clic.",
+    "es": "Para elegir solo archivos sin copia exacta, entra en «1. Elegir fotos». Puedes abrir cada imagen con doble clic.",
+    "en": "To choose only files without an exact copy, open “1. Choose photos”. Double-click any image to open it."
+  },
+  "Permetre descarregar originals d’iCloud per comprovar-los": {
+    "ca": "Permetre descarregar originals d’iCloud per comprovar-los",
+    "es": "Permitir descargar originales de iCloud para comprobarlos",
+    "en": "Allow downloading iCloud originals to check them"
+  },
+  "Pla cancel·lat. La selecció es conserva; no s’ha escrit al destí.": {
+    "ca": "Pla cancel·lat. La selecció es conserva; no s’ha escrit al destí.",
+    "es": "Plan cancelado. Se conserva la selección; no se ha escrito en el destino.",
+    "en": "Plan canceled. Your selection is kept; nothing was written to the destination."
+  },
+  "Pla cancel·lat. No s’ha importat res.": {
+    "ca": "Pla cancel·lat. No s’ha importat res.",
+    "es": "Plan cancelado. No se ha importado nada.",
+    "en": "Plan canceled. Nothing was imported."
+  },
+  "Pla: {0} referències · {1} abans de deduplicar. Confirma per escriure i verificar la còpia.": {
+    "ca": "Pla: {0} referències · {1} abans de deduplicar. Confirma per escriure i verificar la còpia.",
+    "es": "Plan: {0} referencias · {1} antes de deduplicar. Confirma para escribir y verificar la copia.",
+    "en": "Plan: {0} references · {1} before deduplication. Confirm to write and verify the copy."
+  },
+  "Possible duplicat": {
+    "ca": "Possible duplicat",
+    "es": "Posible duplicado",
+    "en": "Possible duplicate"
+  },
+  "Pots tornar a la galeria, revisar la selecció i guardar-la per lots.": {
+    "ca": "Pots tornar a la galeria, revisar la selecció i guardar-la per lots.",
+    "es": "Puedes volver a la galería, revisar la selección y guardarla por lotes.",
+    "en": "You can return to the gallery, review your selection and save it in batches."
+  },
+  "Pots tornar al grup anterior o tancar aquesta finestra. Les decisions guardades es conserven; no s’ha esborrat res.": {
+    "ca": "Pots tornar al grup anterior o tancar aquesta finestra. Les decisions guardades es conserven; no s’ha esborrat res.",
+    "es": "Puedes volver al grupo anterior o cerrar esta ventana. Se mantienen las decisiones guardadas; no se ha borrado nada.",
+    "en": "You can return to the previous group or close this window. Saved decisions are kept; nothing was deleted."
+  },
+  "Preparant Wamedia…": {
+    "ca": "Preparant Wamedia…",
+    "es": "Preparando Wamedia…",
+    "en": "Preparing Wamedia…"
+  },
+  "Preparar exportació": {
+    "ca": "Preparar exportació",
+    "es": "Preparar exportación",
+    "en": "Prepare export"
+  },
+  "Preparat. Prem «Exportar i verificar» per confirmar.": {
+    "ca": "Preparat. Prem «Exportar i verificar» per confirmar.",
+    "es": "Preparado. Pulsa «Exportar y verificar» para confirmar.",
+    "en": "Ready. Choose “Export and verify” to confirm."
+  },
+  "Previsualització": {
+    "ca": "Previsualització",
+    "es": "Vista previa",
+    "en": "Preview"
+  },
+  "Processant · {0} / {1}": {
+    "ca": "Processant · {0} / {1}",
+    "es": "Procesando · {0} / {1}",
+    "en": "Processing · {0} / {1}"
+  },
+  "Prova opcional d’IA local": {
+    "ca": "Prova opcional d’IA local",
+    "es": "Prueba opcional de IA local",
+    "en": "Optional local AI experiment"
+  },
+  "Què vols exportar?": {
+    "ca": "Què vols exportar?",
+    "es": "¿Qué quieres exportar?",
+    "en": "What would you like to export?"
+  },
+  "Rebuda per WhatsApp": {
+    "ca": "Rebuda per WhatsApp",
+    "es": "Recibida por WhatsApp",
+    "en": "Received via WhatsApp"
+  },
+  "Reintentar fallits i pendents": {
+    "ca": "Reintentar fallits i pendents",
+    "es": "Reintentar fallidos y pendientes",
+    "en": "Retry failed and pending"
+  },
+  "Revisa el pla per a Fotos": {
+    "ca": "Revisa el pla per a Fotos",
+    "es": "Revisa el plan para Fotos",
+    "en": "Review the Photos plan"
+  },
+  "Revisa la teua selecció": {
+    "ca": "Revisa la teua selecció",
+    "es": "Revisa tu selección",
+    "en": "Review your selection"
+  },
+  "Revisa l’inventari abans d’exportar.": {
+    "ca": "Revisa l’inventari abans d’exportar.",
+    "es": "Revisa el inventario antes de exportar.",
+    "en": "Review the inventory before exporting."
+  },
+  "Revisa totes les variants (doble clic per ampliar). Confirma només si són la mateixa imatge, sense retalls ni edicions diferents. Un clic tria la versió amb ★; doble clic també l’amplia. Es guarda en confirmar el grup i serà la còpia usada si marques el grup per conservar. Per defecte proposem la de més píxels. Les decisions anteriors es mantenen; si hi ha conflicte, caldrà decidir el grup. «Mantindre separades» desfà l’agrupació, no les decisions que hages pres després. No s’esborra res.": {
+    "ca": "Revisa totes les variants (doble clic per ampliar). Confirma només si són la mateixa imatge, sense retalls ni edicions diferents. Un clic tria la versió amb ★; doble clic també l’amplia. Es guarda en confirmar el grup i serà la còpia usada si marques el grup per conservar. Per defecte proposem la de més píxels. Les decisions anteriors es mantenen; si hi ha conflicte, caldrà decidir el grup. «Mantindre separades» desfà l’agrupació, no les decisions que hages pres després. No s’esborra res.",
+    "es": "Revisa todas las variantes (doble clic para ampliar). Confirma solo si son la misma imagen, sin recortes ni ediciones diferentes. Un clic elige la versión con ★; doble clic también la amplía. Se guarda al confirmar el grupo y será la copia usada si marcas el grupo para conservar. Por defecto proponemos la de más píxeles. Las decisiones anteriores se mantienen; si hay conflicto, habrá que decidir el grupo. «Mantener separadas» deshace la agrupación, no las decisiones que hayas tomado después. No se borra nada.",
+    "en": "Review every variant (double-click to enlarge). Confirm only if they are the same image, without different crops or edits. Click to choose the ★ version; double-click also enlarges it. Your choice is saved when you confirm the group and is used if you mark the group to keep. By default, we suggest the version with the most pixels. Previous decisions remain; conflicts require a group decision. “Keep separate” undoes grouping, not decisions made afterwards. Nothing is deleted."
+  },
+  "Revisar duplicats": {
+    "ca": "Revisar duplicats",
+    "es": "Revisar duplicados",
+    "en": "Review duplicates"
+  },
+  "Revisar fotos i vídeos": {
+    "ca": "Revisar fotos i vídeos",
+    "es": "Revisar fotos y vídeos",
+    "en": "Review photos and videos"
+  },
+  "Revisar selecció": {
+    "ca": "Revisar selecció",
+    "es": "Revisar selección",
+    "en": "Review selection"
+  },
+  "Revisat fins ací…": {
+    "ca": "Revisat fins ací…",
+    "es": "Revisado hasta aquí…",
+    "en": "Reviewed up to here…"
+  },
+  "Revisió": {
+    "ca": "Revisió",
+    "es": "Revisión",
+    "en": "Review"
+  },
+  "Revisió personal": {
+    "ca": "Revisió personal",
+    "es": "Revisión personal",
+    "en": "Personal review"
+  },
+  "Revisió ràpida": {
+    "ca": "Revisió ràpida",
+    "es": "Revisión rápida",
+    "en": "Quick review"
+  },
+  "Selecciona la carpeta concreta que conté Manifest.db, no la carpeta Backup.": {
+    "ca": "Selecciona la carpeta concreta que conté Manifest.db, no la carpeta Backup.",
+    "es": "Selecciona la carpeta concreta que contiene Manifest.db, no la carpeta Backup.",
+    "en": "Select the individual folder containing Manifest.db, not the Backup folder."
+  },
+  "Selecciona la carpeta de la còpia acabada, que conté Manifest.db.": {
+    "ca": "Selecciona la carpeta de la còpia acabada, que conté Manifest.db.",
+    "es": "Selecciona la carpeta de la copia terminada que contiene Manifest.db.",
+    "en": "Select the completed backup folder containing Manifest.db."
+  },
+  "Selecciona la còpia i escriu-ne la contrasenya local.": {
+    "ca": "Selecciona la còpia i escriu-ne la contrasenya local.",
+    "es": "Selecciona la copia e introduce su contraseña local.",
+    "en": "Select the backup and enter its password locally."
+  },
+  "Selecciona l’entorn IA local revisat que conté runtime/bin/python i model. No selecciones backups ni exports.": {
+    "ca": "Selecciona l’entorn IA local revisat que conté runtime/bin/python i model. No selecciones backups ni exports.",
+    "es": "Selecciona el entorno de IA local revisado que contiene runtime/bin/python y model. No selecciones copias de seguridad ni exportaciones.",
+    "en": "Select the reviewed local AI environment containing runtime/bin/python and model. Do not select backups or exports."
+  },
+  "Selecciona l’última foto del tram que has revisat.": {
+    "ca": "Selecciona l’última foto del tram que has revisat.",
+    "es": "Selecciona la última foto del tramo que has revisado.",
+    "en": "Select the last photo in the range you have reviewed."
+  },
+  "Selecciona una foto o un vídeo per veure’n els detalls. Doble clic per obrir-lo.": {
+    "ca": "Selecciona una foto o un vídeo per veure’n els detalls. Doble clic per obrir-lo.",
+    "es": "Selecciona una foto o un vídeo para ver sus detalles. Haz doble clic para abrirlo.",
+    "en": "Select a photo or video to see its details. Double-click to open it."
+  },
+  "Seleccionar entorn revisat…": {
+    "ca": "Seleccionar entorn revisat…",
+    "es": "Seleccionar entorno revisado…",
+    "en": "Select reviewed environment…"
+  },
+  "Seleccionar tot": {
+    "ca": "Seleccionar tot",
+    "es": "Seleccionar todo",
+    "en": "Select all"
+  },
+  "Selecció guardada. Pots continuar triant records.": {
+    "ca": "Selecció guardada. Pots continuar triant records.",
+    "es": "Selección guardada. Puedes seguir eligiendo recuerdos.",
+    "en": "Selection saved. You can keep choosing memories."
+  },
+  "Semblança visual: criteri conservador": {
+    "ca": "Semblança visual: criteri conservador",
+    "es": "Similitud visual: criterio conservador",
+    "en": "Visual similarity: conservative criteria"
+  },
+  "Sense analitzar: format no compatible": {
+    "ca": "Sense analitzar: format no compatible",
+    "es": "Sin analizar: formato no compatible",
+    "en": "Not analyzed: unsupported format"
+  },
+  "Sense coincidència trobada": {
+    "ca": "Sense coincidència trobada",
+    "es": "Sin coincidencia encontrada",
+    "en": "No match found"
+  },
+  "Sense comparació guardada per a aquest arxiu. Pots comparar-lo amb Fotos sense descarregar, importar ni esborrar.": {
+    "ca": "Sense comparació guardada per a aquest arxiu. Pots comparar-lo amb Fotos sense descarregar, importar ni esborrar.",
+    "es": "No hay comparación guardada para este archivo. Puedes compararlo con Fotos sin descargar, importar ni borrar.",
+    "en": "No comparison is saved for this archive. You can compare it with Photos without downloading, importing or deleting."
+  },
+  "Sense còpia exacta a Fotos": {
+    "ca": "Sense còpia exacta a Fotos",
+    "es": "Sin copia exacta en Fotos",
+    "en": "No exact copy in Photos"
+  },
+  "Sense descàrregues": {
+    "ca": "Sense descàrregues",
+    "es": "Sin descargas",
+    "en": "Downloads disabled"
+  },
+  "Suggeriments d’IA": {
+    "ca": "Suggeriments d’IA",
+    "es": "Sugerencias de IA",
+    "en": "AI suggestions"
+  },
+  "Suggeriments d’IA · revisa abans de decidir": {
+    "ca": "Suggeriments d’IA · revisa abans de decidir",
+    "es": "Sugerencias de IA · revisa antes de decidir",
+    "en": "AI suggestions · review before deciding"
+  },
+  "Sí, marcar el tram": {
+    "ca": "Sí, marcar el tram",
+    "es": "Sí, marcar el tramo",
+    "en": "Yes, mark this range"
+  },
+  "Són la mateixa imatge · Agrupar": {
+    "ca": "Són la mateixa imatge · Agrupar",
+    "es": "Son la misma imagen · Agrupar",
+    "en": "Same image · Group"
+  },
+  "Són la mateixa imatge · Unir grups": {
+    "ca": "Són la mateixa imatge · Unir grups",
+    "es": "Son la misma imagen · Unir grupos",
+    "en": "Same image · Merge groups"
+  },
+  "Tot passa en aquest Mac. La contrasenya no es guarda i no s’esborra res de WhatsApp.": {
+    "ca": "Tot passa en aquest Mac. La contrasenya no es guarda i no s’esborra res de WhatsApp.",
+    "es": "Todo ocurre en este Mac. La contraseña no se guarda y no se borra nada de WhatsApp.",
+    "en": "Everything happens on this Mac. The password is not saved and nothing is deleted from WhatsApp."
+  },
+  "Tots els fitxers": {
+    "ca": "Tots els fitxers",
+    "es": "Todos los archivos",
+    "en": "All files"
+  },
+  "Tots els pendents": {
+    "ca": "Tots els pendents",
+    "es": "Todos los pendientes",
+    "en": "All pending"
+  },
+  "Tria l’altre grup i revisa TOTES les variants (doble clic per ampliar). Confirma només si són la mateixa imatge. Usarem la versió amb ★, que pots canviar amb un clic; les marques anteriors i les còpies guardades no canvien. Decisions contradictòries requeriran revisió. No s’esborra res.": {
+    "ca": "Tria l’altre grup i revisa TOTES les variants (doble clic per ampliar). Confirma només si són la mateixa imatge. Usarem la versió amb ★, que pots canviar amb un clic; les marques anteriors i les còpies guardades no canvien. Decisions contradictòries requeriran revisió. No s’esborra res.",
+    "es": "Elige el otro grupo y revisa TODAS las variantes (doble clic para ampliar). Confirma solo si son la misma imagen. Usaremos la versión con ★, que puedes cambiar con un clic; las marcas anteriores y las copias guardadas no cambian. Las decisiones contradictorias necesitarán revisión. No se borra nada.",
+    "en": "Choose the other group and review ALL variants (double-click to enlarge). Confirm only if they are the same image. We will use the ★ version, which you can change with a click; previous choices and saved copies remain unchanged. Conflicting decisions will need review. Nothing is deleted."
+  },
+  "Tria l’entorn revisat de la prova local, amb runtime/bin/python.": {
+    "ca": "Tria l’entorn revisat de la prova local, amb runtime/bin/python.",
+    "es": "Elige el entorno revisado de la prueba local, con runtime/bin/python.",
+    "en": "Choose the reviewed local experiment environment containing runtime/bin/python."
+  },
+  "Tria on vols conservar la selecció. Comprovarem duplicats dins d’aquesta carpeta; no sobreescriurem cap fitxer.": {
+    "ca": "Tria on vols conservar la selecció. Comprovarem duplicats dins d’aquesta carpeta; no sobreescriurem cap fitxer.",
+    "es": "Elige dónde conservar la selección. Comprobaremos duplicados dentro de esta carpeta; no sobrescribiremos ningún archivo.",
+    "en": "Choose where to keep your selection. We will check for duplicates in this folder; no files will be overwritten."
+  },
+  "Tria què vols conservar": {
+    "ca": "Tria què vols conservar",
+    "es": "Elige qué quieres conservar",
+    "en": "Choose what to keep"
+  },
+  "Tria tots els pendents o un lot. Veuràs quants fitxers i quant espai abans de confirmar.": {
+    "ca": "Tria tots els pendents o un lot. Veuràs quants fitxers i quant espai abans de confirmar.",
+    "es": "Elige todos los pendientes o un lote. Verás cuántos archivos y cuánto espacio antes de confirmar.",
+    "en": "Choose all pending items or a batch. You will see the file count and space needed before confirming."
+  },
+  "Tria un arxiu per veure’n les fotos i els vídeos.": {
+    "ca": "Tria un arxiu per veure’n les fotos i els vídeos.",
+    "es": "Elige un archivo para ver sus fotos y vídeos.",
+    "en": "Choose an archive to view its photos and videos."
+  },
+  "Tria una còpia per extraure o compara un arxiu verificat amb Fotos.": {
+    "ca": "Tria una còpia per extraure o compara un arxiu verificat amb Fotos.",
+    "es": "Elige una copia para extraer o compara un archivo verificado con Fotos.",
+    "en": "Choose a backup to extract, or compare a verified archive with Photos."
+  },
+  "Tria una còpia xifrada de Finder acabada: la carpeta que conté Manifest.db.": {
+    "ca": "Tria una còpia xifrada de Finder acabada: la carpeta que conté Manifest.db.",
+    "es": "Elige una copia cifrada de Finder terminada: la carpeta que contiene Manifest.db.",
+    "en": "Choose a completed encrypted Finder backup: the folder containing Manifest.db."
+  },
+  "Triar còpia de Finder…": {
+    "ca": "Triar còpia de Finder…",
+    "es": "Elegir copia de Finder…",
+    "en": "Choose Finder backup…"
+  },
+  "Un fitxer de l’arxiu no ha superat la verificació. No s’ha continuat.": {
+    "ca": "Un fitxer de l’arxiu no ha superat la verificació. No s’ha continuat.",
+    "es": "Un archivo no ha superado la verificación. El proceso no ha continuado.",
+    "en": "An archived file failed verification. The process did not continue."
+  },
+  "Una coincidència ha canviat o no es pot rellegir. Prepara un pla nou.": {
+    "ca": "Una coincidència ha canviat o no es pot rellegir. Prepara un pla nou.",
+    "es": "Una coincidencia ha cambiado o no se puede releer. Prepara un plan nuevo.",
+    "en": "A match has changed or cannot be reread. Prepare a new plan."
+  },
+  "Verificada: ": {
+    "ca": "Verificada: ",
+    "es": "Verificada: ",
+    "en": "Verified: "
+  },
+  "Verificant els fitxers de l’arxiu abans de comparar…": {
+    "ca": "Verificant els fitxers de l’arxiu abans de comparar…",
+    "es": "Verificando los archivos antes de comparar…",
+    "en": "Verifying archived files before comparison…"
+  },
+  "Verificant els originals seleccionats abans de consultar Fotos…": {
+    "ca": "Verificant els originals seleccionats abans de consultar Fotos…",
+    "es": "Verificando los originales seleccionados antes de consultar Fotos…",
+    "en": "Verifying selected originals before checking Photos…"
+  },
+  "Verificant la selecció i buscant còpies idèntiques al destí…": {
+    "ca": "Verificant la selecció i buscant còpies idèntiques al destí…",
+    "es": "Verificando la selección y buscando copias idénticas en el destino…",
+    "en": "Verifying the selection and finding identical copies at the destination…"
+  },
+  "Verificant l’arxiu": {
+    "ca": "Verificant l’arxiu",
+    "es": "Verificando el archivo",
+    "en": "Verifying the archive"
+  },
+  "Verificant l’arxiu abans de comparar: {0} / {1}": {
+    "ca": "Verificant l’arxiu abans de comparar: {0} / {1}",
+    "es": "Verificando el archivo antes de comparar: {0} / {1}",
+    "en": "Verifying the archive before comparison: {0} / {1}"
+  },
+  "Verificar els existents": {
+    "ca": "Verificar els existents",
+    "es": "Verificar los existentes",
+    "en": "Verify existing copies"
+  },
+  "Veure còpies": {
+    "ca": "Veure còpies",
+    "es": "Ver copias",
+    "en": "View copies"
+  },
+  "Veure grups": {
+    "ca": "Veure grups",
+    "es": "Ver grupos",
+    "en": "View groups"
+  },
+  "Vídeo": {
+    "ca": "Vídeo",
+    "es": "Vídeo",
+    "en": "Video"
+  },
+  "Vídeo ": {
+    "ca": "Vídeo ",
+    "es": "Vídeo ",
+    "en": "Video "
+  },
+  "accés a la biblioteca incomplet": {
+    "ca": "accés a la biblioteca incomplet",
+    "es": "acceso incompleto a la biblioteca",
+    "en": "incomplete library access"
+  },
+  "accés pendent": {
+    "ca": "accés pendent",
+    "es": "acceso pendiente",
+    "en": "awaiting access"
+  },
+  "adjunts verificats": {
+    "ca": "adjunts verificats",
+    "es": "adjuntos verificados",
+    "en": "verified attachments"
+  },
+  "data desconeguda": {
+    "ca": "data desconeguda",
+    "es": "fecha desconocida",
+    "en": "unknown date"
+  },
+  "error de lectura": {
+    "ca": "error de lectura",
+    "es": "error de lectura",
+    "en": "read error"
+  },
+  "fitxers guardats": {
+    "ca": "fitxers guardats",
+    "es": "archivos guardados",
+    "en": "saved files"
+  },
+  "hi ha elements sense cobertura de recursos suficient": {
+    "ca": "hi ha elements sense cobertura de recursos suficient",
+    "es": "hay elementos sin cobertura suficiente de recursos",
+    "en": "some items lack sufficient resource coverage"
+  },
+  "la cobertura disponible no permet confirmar totes les absències": {
+    "ca": "la cobertura disponible no permet confirmar totes les absències",
+    "es": "la cobertura disponible no permite confirmar todas las ausencias",
+    "en": "available coverage cannot confirm every absence"
+  },
+  "lectura acabada": {
+    "ca": "lectura acabada",
+    "es": "lectura terminada",
+    "en": "scan finished"
+  },
+  "lectura interrompuda": {
+    "ca": "lectura interrompuda",
+    "es": "lectura interrumpida",
+    "en": "scan interrupted"
+  },
+  "lectura parcial": {
+    "ca": "lectura parcial",
+    "es": "lectura parcial",
+    "en": "partial scan"
+  },
+  "queden originals d’iCloud sense llegir": {
+    "ca": "queden originals d’iCloud sense llegir",
+    "es": "quedan originales de iCloud sin leer",
+    "en": "some iCloud originals remain unread"
+  },
+  "{0}\n\n{1} còpies noves · {2} ja existents. Espai: {3}.\n\nRellegirem cada còpia per verificar-ne la mida i el contingut. No s’esborra ni se sobreescriu res.": {
+    "ca": "{0}\n\n{1} còpies noves · {2} ja existents. Espai: {3}.\n\nRellegirem cada còpia per verificar-ne la mida i el contingut. No s’esborra ni se sobreescriu res.",
+    "es": "{0}\n\n{1} copias nuevas · {2} ya existentes. Espacio: {3}.\n\nReleeremos cada copia para verificar su tamaño y contenido. No se borra ni se sobrescribe nada.",
+    "en": "{0}\n\n{1} new copies · {2} already exist. Space: {3}.\n\nWe will reread each copy to verify its size and content. Nothing is deleted or overwritten."
+  },
+  "{0} amb decisió · {1} pendents · {2} dubtes · {3} seleccionats sense comprovant a Fotos": {
+    "ca": "Amb decisió: {0} · Pendents: {1} · Dubtes: {2} · Seleccionats sense comprovant a Fotos: {3}",
+    "es": "Con decisión: {0} · Pendientes: {1} · Dudas: {2} · Seleccionados sin comprobante en Fotos: {3}",
+    "en": "Decided: {0} · Pending: {1} · Unsure: {2} · Selected without a Photos receipt: {3}"
+  },
+  "{0} còpies": {
+    "ca": "{0} còpies",
+    "es": "{0} copias",
+    "en": "{0} copies",
+    "ca.one": "{0} còpia",
+    "es.one": "{0} copia",
+    "en.one": "{0} copy"
+  },
+  "{0} còpies · millor resolució": {
+    "ca": "{0} còpies · millor resolució",
+    "es": "{0} copias · mejor resolución",
+    "en": "{0} copies · highest resolution",
+    "ca.one": "{0} còpia · millor resolució",
+    "es.one": "{0} copia · mejor resolución",
+    "en.one": "{0} copy · highest resolution"
+  },
+  "{0} fitxers a l’arxiu · Compara’ls amb Fotos per saber quins ja hi són": {
+    "ca": "{0} fitxers a l’arxiu · Compara’ls amb Fotos per saber quins ja hi són",
+    "es": "{0} archivos en el archivo · Compáralos con Fotos para saber cuáles ya están",
+    "en": "{0} archived files · Compare with Photos to see which are already there"
+  },
+  "{0} fitxers en aquesta vista · Doble clic per veure’n un.": {
+    "ca": "{0} fitxers en aquesta vista · Doble clic per veure’n un.",
+    "es": "{0} archivos en esta vista · Haz doble clic para abrirlos.",
+    "en": "{0} files in this view · Double-click to open."
+  },
+  "{0} fitxers sense còpia exacta trobada. Els pendents encara podrien ser a Fotos.": {
+    "ca": "{0} fitxers sense còpia exacta trobada. Els pendents encara podrien ser a Fotos.",
+    "es": "{0} archivos sin copia exacta encontrada. Los pendientes podrían estar en Fotos.",
+    "en": "{0} files without a found exact copy. Unresolved items may still be in Photos."
+  },
+  "{0} ja són a Fotos: es verificaran sense duplicar-los.\n{1} sense còpia exacta en els recursos comprovats: es poden importar.\n{2} pendents de comprovar o d’una importació interrompuda: no s’importaran.\n\nRecursos que requerien iCloud: {3} · llegits amb permís: {4}. Descartats per mida diferent: {5}.\n\nLa comprovació cobreix els recursos que Fotos permet llegir. No detecta com a idèntiques les versions recomprimides o editades. Cada importació es rellegirà des de Fotos; no s’esborrarà cap original.": {
+    "ca": "{0} ja són a Fotos: es verificaran sense duplicar-los.\n{1} sense còpia exacta en els recursos comprovats: es poden importar.\n{2} pendents de comprovar o d’una importació interrompuda: no s’importaran.\n\nRecursos que requerien iCloud: {3} · llegits amb permís: {4}. Descartats per mida diferent: {5}.\n\nLa comprovació cobreix els recursos que Fotos permet llegir. No detecta com a idèntiques les versions recomprimides o editades. Cada importació es rellegirà des de Fotos; no s’esborrarà cap original.",
+    "es": "{0} ya están en Fotos: se verificarán sin duplicarlos.\n{1} sin copia exacta en los recursos comprobados: se pueden importar.\n{2} pendientes de comprobar o de una importación interrumpida: no se importarán.\n\nRecursos que requerían iCloud: {3} · leídos con permiso: {4}. Descartados por tamaño diferente: {5}.\n\nLa comprobación cubre los recursos que Fotos permite leer. No considera idénticas las versiones recomprimidas o editadas. Cada importación se releerá desde Fotos; no se borrará ningún original.",
+    "en": "{0} already in Photos: they will be verified without duplication.\n{1} without an exact copy in checked resources: ready to import.\n{2} unchecked or from an interrupted import: they will not be imported.\n\nResources requiring iCloud: {3} · read with permission: {4}. Excluded due to different size: {5}.\n\nThis check covers resources Photos allows us to read. Recompressed or edited versions are not considered identical. Each import will be reread from Photos; no originals will be deleted."
+  },
+  "{0} per conservar · {1} amb comprovant": {
+    "ca": "{0} per conservar · {1} amb comprovant",
+    "es": "{0} para conservar · {1} con comprobante",
+    "en": "{0} to keep · {1} with receipt"
+  },
+  "{0} per revisar · {1} ja a Fotos · {2} sense còpia exacta": {
+    "ca": "{0} per revisar · {1} ja a Fotos · {2} sense còpia exacta",
+    "es": "{0} por revisar · {1} ya en Fotos · {2} sin copia exacta",
+    "en": "{0} to review · {1} already in Photos · {2} without an exact copy"
+  },
+  "{0} {1}  ·  {2} pendents  ·  {3} errors  ·  {4} no disponibles a la còpia": {
+    "ca": "{0} {1}  ·  {2} pendents  ·  {3} errors  ·  {4} no disponibles a la còpia",
+    "es": "{0} {1}  ·  {2} pendientes  ·  {3} errores  ·  {4} no disponibles en la copia",
+    "en": "{0} {1}  ·  {2} pending  ·  {3} errors  ·  {4} unavailable in the backup"
+  },
+  "{0} · {1} · Doble clic per veure’l.": {
+    "ca": "{0} · {1} · Doble clic per veure’l.",
+    "es": "{0} · {1} · Haz doble clic para abrirlo.",
+    "en": "{0} · {1} · Double-click to open."
+  },
+  "{0} · {1} · {2}\n{3}{4}\nDoble clic per veure’l.": {
+    "ca": "{0} · {1} · {2}\n{3}{4}\nDoble clic per veure’l.",
+    "es": "{0} · {1} · {2}\n{3}{4}\nHaz doble clic para abrirlo.",
+    "en": "{0} · {1} · {2}\n{3}{4}\nDouble-click to open."
+  },
+  "{0}: {1} / {2} verificats": {
+    "ca": "{0}: {1} / {2} verificats",
+    "es": "{0}: {1} / {2} verificados",
+    "en": "{0}: {1} / {2} verified"
+  },
+  "{0}Variant {1} · {2} × {3}{4}": {
+    "ca": "{0}Variant {1} · {2} × {3}{4}",
+    "es": "{0}Variante {1} · {2} × {3}{4}",
+    "en": "{0}Variant {1} · {2} × {3}{4}"
+  },
+  "← Grup anterior": {
+    "ca": "← Grup anterior",
+    "es": "← Grupo anterior",
+    "en": "← Previous group"
+  },
+  "⌘Z · Desfer": {
+    "ca": "⌘Z · Desfer",
+    "es": "⌘Z · Deshacer",
+    "en": "⌘Z · Undo"
+  },
+  "★ Aquesta serà la versió del grup unit si confirmes la unió.": {
+    "ca": "★ Aquesta serà la versió del grup unit si confirmes la unió.",
+    "es": "★ Esta será la versión del grupo unido si confirmas la unión.",
+    "en": "★ This will be the merged group’s version if you confirm the merge."
+  },
+  "★ Nova versió triada. Prem confirmar per guardar-la; encara no s’ha canviat el grup.": {
+    "ca": "★ Nova versió triada. Prem confirmar per guardar-la; encara no s’ha canviat el grup.",
+    "es": "★ Nueva versión elegida. Pulsa confirmar para guardarla; el grupo todavía no ha cambiado.",
+    "en": "★ New version chosen. Confirm to save it; the group has not changed yet."
+  },
+  "★ Partim de la versió del grup actual. Clica qualsevol variant per triar la còpia del grup unit.": {
+    "ca": "★ Partim de la versió del grup actual. Clica qualsevol variant per triar la còpia del grup unit.",
+    "es": "★ Partimos de la versión del grupo actual. Haz clic en cualquier variante para elegir la copia del grupo unido.",
+    "en": "★ Starting with the current group’s version. Click any variant to choose the merged group’s copy."
+  },
+  "★ Versió proposada o guardada. Pots triar-ne una altra abans de confirmar.": {
+    "ca": "★ Versió proposada o guardada. Pots triar-ne una altra abans de confirmar.",
+    "es": "★ Versión propuesta o guardada. Puedes elegir otra antes de confirmar.",
+    "en": "★ Suggested or saved version. You can choose another before confirming."
+  },
+  "Actualitzar": {
+    "ca": "Actualitzar",
+    "es": "Actualizar",
+    "en": "Refresh"
+  },
+  "Arxiu": {
+    "ca": "Arxiu",
+    "es": "Archivo",
+    "en": "Archive"
+  },
+  "Biblioteca": {
+    "ca": "Biblioteca",
+    "es": "Biblioteca",
+    "en": "Library"
+  },
+  "Cancel·lar": {
+    "ca": "Cancel·lar",
+    "es": "Cancelar",
+    "en": "Cancel"
+  },
+  "Carpeta": {
+    "ca": "Carpeta",
+    "es": "Carpeta",
+    "en": "Folder"
+  },
+  "Cerca": {
+    "ca": "Cerca",
+    "es": "Buscar",
+    "en": "Search"
+  },
+  "Conservar": {
+    "ca": "Conservar",
+    "es": "Conservar",
+    "en": "Keep"
+  },
+  "Continuar": {
+    "ca": "Continuar",
+    "es": "Continuar",
+    "en": "Continue"
+  },
+  "Copiar": {
+    "ca": "Copiar",
+    "es": "Copiar",
+    "en": "Copy"
+  },
+  "Decisions": {
+    "ca": "Decisions",
+    "es": "Decisiones",
+    "en": "Decisions"
+  },
+  "Desfer": {
+    "ca": "Desfer",
+    "es": "Deshacer",
+    "en": "Undo"
+  },
+  "Dubte": {
+    "ca": "Dubte",
+    "es": "Duda",
+    "en": "Unsure"
+  },
+  "Duplicats": {
+    "ca": "Duplicats",
+    "es": "Duplicados",
+    "en": "Duplicates"
+  },
+  "Editar": {
+    "ca": "Editar",
+    "es": "Editar",
+    "en": "Edit"
+  },
+  "Enganxar": {
+    "ca": "Enganxar",
+    "es": "Pegar",
+    "en": "Paste"
+  },
+  "Fitxer": {
+    "ca": "Fitxer",
+    "es": "Archivo",
+    "en": "File"
+  },
+  "Foto": {
+    "ca": "Foto",
+    "es": "Foto",
+    "en": "Photo"
+  },
+  "Fotos": {
+    "ca": "Fotos",
+    "es": "Fotos",
+    "en": "Photos"
+  },
+  "IA": {
+    "ca": "IA",
+    "es": "IA",
+    "en": "AI"
+  },
+  "Mida": {
+    "ca": "Mida",
+    "es": "Tamaño",
+    "en": "Size"
+  },
+  "Pausar": {
+    "ca": "Pausar",
+    "es": "Pausar",
+    "en": "Pause"
+  },
+  "Pendent": {
+    "ca": "Pendent",
+    "es": "Pendiente",
+    "en": "Pending"
+  },
+  "Retallar": {
+    "ca": "Retallar",
+    "es": "Cortar",
+    "en": "Cut"
+  },
+  "Tancar": {
+    "ca": "Tancar",
+    "es": "Cerrar",
+    "en": "Close"
+  },
+  "Tipus": {
+    "ca": "Tipus",
+    "es": "Tipo",
+    "en": "Type"
+  },
+  "Tots": {
+    "ca": "Tots",
+    "es": "Todos",
+    "en": "All"
+  },
+  "Tram": {
+    "ca": "Tram",
+    "es": "Tramo",
+    "en": "Range"
+  },
+  "Variant": {
+    "ca": "Variant",
+    "es": "Variante",
+    "en": "Variant"
+  },
+  "Verificada": {
+    "ca": "Verificada",
+    "es": "Verificada",
+    "en": "Verified"
+  },
+  "Veure": {
+    "ca": "Veure",
+    "es": "Ver",
+    "en": "View"
+  },
+  "confirmat": {
+    "ca": "confirmat",
+    "es": "confirmado",
+    "en": "confirmed"
+  },
+  "pendent": {
+    "ca": "pendent",
+    "es": "pendiente",
+    "en": "pending"
+  },
+  "inici": {
+    "ca": "inici",
+    "es": "inicio",
+    "en": "start"
+  },
+  "excloses": {
+    "ca": "excloses",
+    "es": "excluidas",
+    "en": "excluded"
+  },
+  "Canviar l’idioma": {
+    "ca": "Canviar l’idioma",
+    "es": "Cambiar el idioma",
+    "en": "Change language"
+  },
+  "Acaba o pausa l’operació i tanca els visors abans de canviar l’idioma. Les decisions es mantenen guardades.": {
+    "ca": "Acaba o pausa l’operació i tanca els visors abans de canviar l’idioma. Les decisions es mantenen guardades.",
+    "es": "Termina o pausa la operación y cierra los visores antes de cambiar el idioma. Las decisiones siguen guardadas.",
+    "en": "Finish or pause the operation and close viewers before changing language. Your decisions remain saved."
+  },
+  "Idioma de l’app": {
+    "ca": "Idioma de l’app",
+    "es": "Idioma de la app",
+    "en": "App language"
+  },
+  "Tria l’idioma. La finestra s’actualitzarà ara, sense canviar les seleccions ni els comprovants. Els diàlegs de macOS poden seguir l’idioma del sistema.": {
+    "ca": "Tria l’idioma. La finestra s’actualitzarà ara, sense canviar les seleccions ni els comprovants. Els diàlegs de macOS poden seguir l’idioma del sistema.",
+    "es": "Elige el idioma. La ventana se actualizará ahora sin cambiar las selecciones ni los comprobantes. Los diálogos de macOS pueden seguir el idioma del sistema.",
+    "en": "Choose a language. The window will update now without changing selections or receipts. macOS dialogs may follow the system language."
+  },
+  "Idioma del sistema": {
+    "ca": "Idioma del sistema",
+    "es": "Idioma del sistema",
+    "en": "System language"
+  },
+  "Aplicar idioma": {
+    "ca": "Aplicar idioma",
+    "es": "Aplicar idioma",
+    "en": "Apply language"
+  },
+  "report.language": {
+    "ca": "Idioma",
+    "es": "Idioma",
+    "en": "Language"
+  },
+  "report.title": {
+    "ca": "Comparació amb Fotos · només lectura",
+    "es": "Comparación con Fotos · solo lectura",
+    "en": "Comparison with Photos · read-only"
+  },
+  "report.safety": {
+    "ca": "«Coincidència exacta» significa la mateixa mida i SHA-256 d’un recurs complet de Fotos. «Sense còpia exacta» cobreix només els recursos accessibles comprovats en aquesta data; una versió editada o recomprimida pot existir. Els pendents inclouen originals d’iCloud no llegits i cobertura incompleta. Altres biblioteques i contingut no sincronitzat o bloquejat queden fora de l’abast. No s’ha importat, modificat ni esborrat res. Aquest informe no autoritza cap eliminació.",
+    "es": "«Coincidencia exacta» significa el mismo tamaño y SHA-256 de un recurso completo de Fotos. «Sin copia exacta» cubre solo los recursos accesibles comprobados en esta fecha; puede existir una versión editada o recomprimida. Los pendientes incluyen originales de iCloud no leídos y cobertura incompleta. Otras bibliotecas y contenido no sincronizado o bloqueado quedan fuera del alcance. No se ha importado, modificado ni borrado nada. Este informe no autoriza ninguna eliminación.",
+    "en": "“Exact match” means the same size and SHA-256 of a complete Photos resource. “No exact copy” covers only accessible resources checked on this date; an edited or recompressed version may exist. Unresolved items include unread iCloud originals and incomplete coverage. Other libraries and unsynchronized or locked content are outside scope. Nothing was imported, changed or deleted. This report does not authorize deletion."
+  },
+  "report.pending": {
+    "ca": "«Per revisar» inclou tots els fitxers sense coincidència exacta trobada, també els pendents. No demostra que falten a Fotos. Una lectura acabada pot tindre cobertura incompleta.",
+    "es": "«Por revisar» incluye todos los archivos sin coincidencia exacta encontrada, también los pendientes. No demuestra que falten en Fotos. Una lectura terminada puede tener cobertura incompleta.",
+    "en": "“To review” includes all files without a found exact match, including unresolved items. It does not prove they are absent from Photos. A finished scan may have incomplete coverage."
+  },
+  "report.coverage": {
+    "ca": "Abast i cobertura · dades tècniques originals",
+    "es": "Alcance y cobertura · datos técnicos originales",
+    "en": "Scope and coverage · original technical data"
+  },
+  "report.exact": {
+    "ca": "Coincidència exacta",
+    "es": "Coincidencia exacta",
+    "en": "Exact match"
+  },
+  "report.previous": {
+    "ca": "Anterior",
+    "es": "Anterior",
+    "en": "Previous"
+  },
+  "report.next": {
+    "ca": "Següent",
+    "es": "Siguiente",
+    "en": "Next"
+  },
+  "report.file": {
+    "ca": "Fitxer de l’arxiu",
+    "es": "Archivo guardado",
+    "en": "Archived file"
+  },
+  "report.typeSize": {
+    "ca": "Tipus / mida",
+    "es": "Tipo / tamaño",
+    "en": "Type / size"
+  },
+  "report.result": {
+    "ca": "Resultat",
+    "es": "Resultado",
+    "en": "Result"
+  },
+  "report.matches": {
+    "ca": "Recursos coincidents a Fotos",
+    "es": "Recursos coincidentes en Fotos",
+    "en": "Matching Photos resources"
+  },
+  "report.search": {
+    "ca": "Cerca per fitxer o nom a Fotos",
+    "es": "Buscar por archivo o nombre en Fotos",
+    "en": "Search by file or Photos name"
+  },
+  "report.filter": {
+    "ca": "Filtrar resultats",
+    "es": "Filtrar resultados",
+    "en": "Filter results"
+  },
+  "report.stats": {
+    "ca": "Fitxers: {0} · Coincidències exactes: {1} · Sense còpia exacta: {2} · Pendents: {3} · Estat: {4}",
+    "es": "Archivos: {0} · Coincidencias exactas: {1} · Sin copia exacta: {2} · Pendientes: {3} · Estado: {4}",
+    "en": "Files: {0} · Exact matches: {1} · No exact copy: {2} · Unresolved: {3} · Status: {4}"
+  },
+  "report.state.completed": {
+    "ca": "Acabat",
+    "es": "Terminado",
+    "en": "Completed"
+  },
+  "report.state.cancelled": {
+    "ca": "Interromput",
+    "es": "Interrumpido",
+    "en": "Interrupted"
+  },
+  "report.state.failed": {
+    "ca": "Error",
+    "es": "Error",
+    "en": "Failed"
+  },
+  "report.state.scanning": {
+    "ca": "Llegint",
+    "es": "Leyendo",
+    "en": "Scanning"
+  },
+  "report.state.denied": {
+    "ca": "Accés no concedit",
+    "es": "Acceso no concedido",
+    "en": "Access denied"
+  },
+  "report.state.running": {
+    "ca": "En curs",
+    "es": "En curso",
+    "en": "In progress"
+  },
+  "report.state.limited": {
+    "ca": "Accés limitat",
+    "es": "Acceso limitado",
+    "en": "Limited access"
+  },
+  "report.state.not_authorized": {
+    "ca": "Accés no autoritzat",
+    "es": "Acceso no autorizado",
+    "en": "Not authorized"
+  },
+  "report.state.unavailable": {
+    "ca": "No disponible",
+    "es": "No disponible",
+    "en": "Unavailable"
+  },
+  "report.state.preparing": {
+    "ca": "Preparant",
+    "es": "Preparando",
+    "en": "Preparing"
+  },
+  "report.scope": {
+    "ca": "Fotos: {0} de {1} elements visibles revisats. Recursos complets llegits: {2}; no disponibles localment: {3}.",
+    "es": "Fotos: {0} de {1} elementos visibles revisados. Recursos completos leídos: {2}; no disponibles localmente: {3}.",
+    "en": "Photos: {0} of {1} visible items reviewed. Complete resources read: {2}; unavailable locally: {3}."
+  },
+  "report.hidden": {
+    "ca": "S’han inclòs els elements ocults accessibles.",
+    "es": "Se han incluido los elementos ocultos accesibles.",
+    "en": "Accessible hidden items were included."
+  },
+  "report.noHidden": {
+    "ca": "Aquest informe anterior no inclou elements ocults.",
+    "es": "Este informe anterior no incluye elementos ocultos.",
+    "en": "This older report does not include hidden items."
+  },
+  "report.network": {
+    "ca": "Descàrregues d’iCloud autoritzades.",
+    "es": "Descargas de iCloud autorizadas.",
+    "en": "iCloud downloads were authorized."
+  },
+  "report.noNetwork": {
+    "ca": "Descàrregues d’iCloud desactivades.",
+    "es": "Descargas de iCloud desactivadas.",
+    "en": "iCloud downloads were disabled."
+  },
+  "report.date": {
+    "ca": "Data: {0}. Un element pot tindre diversos recursos (original, edició o Live Photo).",
+    "es": "Fecha: {0}. Un elemento puede tener varios recursos (original, edición o Live Photo).",
+    "en": "Date: {0}. An item can have several resources (original, edit or Live Photo)."
+  },
+  "report.unknown": {
+    "ca": "Hi ha elements sense cobertura suficient: no se n’ha pogut demostrar l’absència.",
+    "es": "Hay elementos sin cobertura suficiente: no se ha podido demostrar su ausencia.",
+    "en": "Some items lack sufficient coverage: their absence could not be established."
+  },
+  "report.changed": {
+    "ca": "Fotos ha notificat canvis durant la lectura. El resultat correspon als recursos llegits, no a una instantània atòmica de la biblioteca.",
+    "es": "Fotos ha notificado cambios durante la lectura. El resultado corresponde a los recursos leídos, no a una instantánea atómica de la biblioteca.",
+    "en": "Photos reported changes during the scan. Results describe the resources read, not an atomic snapshot of the library."
+  },
+  "report.resource": {
+    "ca": "recurs {0}",
+    "es": "recurso {0}",
+    "en": "resource {0}"
+  },
+  "report.page": {
+    "ca": "{0}/{1} · Resultats: {2}",
+    "es": "{0}/{1} · Resultados: {2}",
+    "en": "{0}/{1} · Results: {2}"
+  },
+  "ai.photo": {
+    "ca": "Fotografia",
+    "es": "Fotografía",
+    "en": "Photograph"
+  },
+  "ai.screenshot": {
+    "ca": "Captura de pantalla",
+    "es": "Captura de pantalla",
+    "en": "Screenshot"
+  },
+  "ai.document": {
+    "ca": "Document",
+    "es": "Documento",
+    "en": "Document"
+  },
+  "ai.advert": {
+    "ca": "Anunci",
+    "es": "Anuncio",
+    "en": "Advertisement"
+  },
+  "ai.illustration": {
+    "ca": "Il·lustració",
+    "es": "Ilustración",
+    "en": "Illustration"
+  },
+  "ai.other": {
+    "ca": "Altres",
+    "es": "Otros",
+    "en": "Other"
+  },
+  "final": {
+    "ca": "final",
+    "es": "final",
+    "en": "end"
+  },
+  "report.state.blocked": {
+    "ca": "Accés pendent",
+    "es": "Acceso pendiente",
+    "en": "Awaiting access"
+  },
+  "report.state.unknown": {
+    "ca": "Estat desconegut",
+    "es": "Estado desconocido",
+    "en": "Unknown status"
+  }
+}

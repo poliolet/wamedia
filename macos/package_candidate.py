@@ -34,11 +34,21 @@ Signatura ad hoc de desenvolupament: encara sense Developer ID ni
 notarització. No és la distribució pública definitiva. No desactives
 Gatekeeper ni altres proteccions si macOS la bloqueja; comunica el missatge.
 
+Idioma / Language: Català, Español, English.
+Canvia'l amb el globus o Wamedia → Idioma / Language… (⌘,).
+
+Candidato local de prueba; todavía sin firma Developer ID ni notarización.
+Cierra cualquier versión anterior antes de abrir esta copia. Los archivos,
+selecciones y comprobantes siguen en Application Support. Python está incluido;
+la IA opcional y sus modelos van aparte. No se importa, borra ni instala nada
+automáticamente. Usa el globo o Wamedia → Idioma / Language… para elegir Español.
+
 Local test candidate; not yet Developer ID signed or notarized.
 Quit any earlier Wamedia instance before opening this copy. Existing
 archives and review decisions remain in Application Support. Python is
 included; optional AI runtime/models are separate. No automatic import,
-deletion or installation is performed.
+deletion or installation is performed. Use the globe button or
+Wamedia → Idioma / Language… to choose English.
 ''')
         subprocess.run(['/usr/bin/hdiutil','create','-volname','Wamedia '+version+' Local Test',
                         '-srcfolder',str(stage),'-format','UDZO',str(output)],check=True)

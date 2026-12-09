@@ -190,7 +190,7 @@ def main():
         path=Path(request['path'])
         if path.parent!=comparisons or path.resolve()!=path:raise ValueError('INVALID_COMPARISON')
         sys.path.insert(0,str(ROOT/'preview/photos'));import report
-        emit('comparison_rendered',path=str(path),**report.render(path))
+        emit('comparison_rendered',path=str(path),**report.render(path,request.get('language','ca')))
     else:raise ValueError('INVALID_OPERATION')
 
 

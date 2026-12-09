@@ -18,7 +18,7 @@ func comparisonReviewRows(_ files:[[String:Any]], previous:[[String:Any]], sameA
             for key in personal { row[key]=old[key] }
         }
         let video=["mp4","mov"].contains(file["kind"] as? String ?? "")
-        row["display_name"]="\(video ? "Vídeo" : "Foto") \(index+1)"
+        row["display_name"]="\(video ? L("Vídeo") : L("Foto")) \(index+1)"
         return row
     }
 }
