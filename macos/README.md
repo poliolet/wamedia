@@ -49,7 +49,7 @@ python3 -m unittest discover -s tests -p 'test_photos_compare.py' -v
 
 The build refuses an existing destination, runs a disposable broker startup and verifies the ad-hoc signature afterwards. Python bytecode caching is disabled before loading bundled modules so runtime use cannot add files to sealed resources. The broker integration fixture checks encrypted inventory/export, pause/EOF, protocol rejection, wrong passwords, resumption/deduplication, failed-reference retry, read-only comparison preparation, altered-output rejection and the signature after runtime use. The UI smoke mode exercises controls and review filters with invented PNG illustrations, validates real thumbnail rendering and safe path rejection, and produces local screenshots; it does not access backups or Photos. The optional `--check-saved-review /private/tmp/ui-state.json` diagnostic only loads saved archive/report metadata and records aggregate UI state, leaving the app open without starting extraction or a Photos scan.
 
-Store build/test execution results and screenshots outside Git. Distribution still requires packaging the runtime, a project-license decision, dependency-license review, supported-system testing, developer signing/notarization and an update policy. Ad-hoc signing here is only for local execution.
+Store build/test execution results and screenshots outside Git. Distribution still requires packaging the runtime, bundled dependency-license review, supported-system testing, developer signing/notarization and an update policy. Apache-2.0 is adopted for the project. See the [distribution and localization milestones](../docs/DISTRIBUTION.md). Ad-hoc signing here is only for local execution.
 
 ## Select and preserve
 

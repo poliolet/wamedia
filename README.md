@@ -39,6 +39,8 @@ The integrated [read-only PhotoKit comparison](preview/photos/README.md) compare
 - `locks/macos-preview-dependencies.json`: pinned public runtime artifacts.
 - `tools/`: retained synthetic experiment and disabled build-contract helpers.
 
+For the next installable beta and complete Catalan/Spanish/English support, see the [distribution and localization milestones](docs/DISTRIBUTION.md).
+
 ## Development boundary
 
 Git contains reusable code, invented test inputs, dependency declarations and technical documentation. **Do not commit execution results (including aggregate or synthetic reports), personal data, backups, catalogs, credentials, media, screenshots, private operational notes or machine inventories.** Authored documentation diagrams in `docs/images/` are allowed when they contain only generic explanations, no media or execution results, and are labelled as illustrations. Generated reports stay in ignored local storage; personal project evidence belongs outside this repository.
