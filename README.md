@@ -1,6 +1,6 @@
 # Wamedia Archiver
 
-A local-first WhatsApp media archiver for macOS, in development, with a native interface over a Python extraction engine. The product goal is to free iPhone space after users preserve their important WhatsApp media in Photos or another destination without duplicates. This repository is being prepared for open-source and commercial distribution. It remains private while the project license is selected; no open-source license has been granted yet. See [the licensing proposal](docs/LICENSING.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+A local-first WhatsApp media archiver for macOS, in development, with a native interface over a Python extraction engine. The product goal is to free iPhone space after users preserve their important WhatsApp media in Photos or another destination without duplicates. Wamedia is open-source software licensed under [Apache-2.0](LICENSE), permitting commercial use and distribution under its terms. See [project licensing](docs/LICENSING.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Com usar Wamedia
 
@@ -45,4 +45,4 @@ Git contains reusable code, invented test inputs, dependency declarations and te
 
 The preview reuses `iphone-backup-decrypt` and PyCryptodome from validated offline artifacts. Cloning alone does not provision them. Run the focused tests described in the preview guide after provisioning; historical Linux helpers may require separate platform artifacts and confinement.
 
-The product is under development. Distribution requires an explicit project-license decision, review of dependency licenses and a reviewed packaging/update process. Local builds are ad-hoc signed; no public publishing, release, developer signing or notarization is configured by this repository.
+The product is under development. The source is available under Apache-2.0. Distributing an application bundle requires review of the exact bundled dependencies and packaging/update process. Local builds are ad-hoc signed; no universal installer, Developer ID signing, notarization or automated binary release is configured by this repository.

@@ -1,6 +1,6 @@
 # Third-party components and distribution boundaries
 
-This document does not grant a license to the Wamedia project. The project license is pending selection. External components retain their own licenses, independently of any later project license.
+Wamedia project materials are licensed under [Apache-2.0](LICENSE), except where separate terms are identified. External components retain their own licenses. The project license does not relicense dependencies, system frameworks or model weights.
 
 ## Extraction dependencies
 

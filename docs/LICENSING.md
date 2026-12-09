@@ -1,30 +1,33 @@
-# Project licensing proposal
+# Project licensing
 
-**Status: proposal only, not adopted.** This repository remains private. There is no project LICENSE grant yet. Third-party components retain their own licenses.
+Wamedia project code, documentation and original project assets are licensed under the **Apache License, Version 2.0**, except where separate terms are identified. See the complete [LICENSE](../LICENSE), the project [NOTICE](../NOTICE) and [third-party notices](../THIRD_PARTY_NOTICES.md).
 
-## Recommended: Apache License 2.0
+Copyright 2026 poliolet
 
-Apache-2.0 allows commercial use, modification, redistribution and selling copies. It includes an explicit contributor patent license (subject to its terms), requires preservation of applicable notices and identification of modified files, and does not grant trademark rights. A paid application, support and separately licensed extensions can coexist with Apache-licensed source.
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this work except in compliance with the License.
+You may obtain a copy of the License at
 
-The trade-off is that other people can also redistribute and sell forks, including proprietary modifications, subject to the license conditions. Apache-2.0 does not require downstream changes to be published. Selling an open-source app is allowed; exclusive commercial use cannot be reserved while giving others ordinary open-source rights.
+https://www.apache.org/licenses/LICENSE-2.0
 
-The official app can compete through its trusted distribution, signing/notarization, updates, usability and support. This proposal is not permission to use third-party trademarks and does not select a trademark policy for the project.
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 
-## Alternative: Mozilla Public License 2.0
+## Commercial use and contributions
 
-MPL-2.0 also permits commercial distribution, but distributed changes to covered files must remain available under MPL. It permits combination with separate proprietary files. Choose this if preserving openness of modifications to the existing code is more important than a fully permissive license. It does not prevent competitors from selling compliant forks.
+Apache-2.0 permits commercial use, modification, redistribution and selling copies. It includes a contributor patent license within its stated scope. Distributed copies must comply with the license, including applicable attribution, license and modification notices. It does not grant trademark rights.
 
-## Before adopting and publishing
+A paid application and support can coexist with this open-source project. Others can also distribute commercial forks and proprietary modifications subject to the license conditions; downstream source publication is not required by Apache-2.0. Contributions intentionally submitted for inclusion are governed by section 5 of the license unless explicitly stated otherwise.
 
-1. Select the license and confirm authority to license the project contributions and brand assets.
-2. Add the unmodified official license text and accurate applicable notices; update this document and README to state the adopted license.
-3. Keep third-party notices and terms separate from the project license. Do not apply a blanket project license to external dependencies or model weights.
-4. Review the exact release package, including Python, native libraries and optional AI dependencies, before distributing a signed binary. A source publication does not certify binary distribution readiness.
-5. Publish only after explicit approval. This proposal does not change repository visibility.
+## External components and application bundles
 
-## Primary sources
+Third-party packages, Apple frameworks and optional AI model weights retain their own terms. Their notices are not replaced by Apache-2.0. No model weights, installed runtimes or dependency wheels are included in this repository.
 
-- [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
-- [Apache: applying the license](https://www.apache.org/legal/apply-license)
-- [Mozilla MPL 2.0 FAQ](https://www.mozilla.org/en-US/MPL/2.0/FAQ/)
-- [GitHub: licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+Source availability does not imply a ready-to-distribute application bundle. Before shipping a binary, review the exact Python/native/optional AI dependencies, include their applicable notices and complete packaging, signing and update checks. See [third-party distribution boundaries](../THIRD_PARTY_NOTICES.md).
+
+## Official license
+
+The full license governs; this page is an overview. See [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
