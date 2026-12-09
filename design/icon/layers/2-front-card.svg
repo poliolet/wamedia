@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17A894"/>
+      <stop offset="1" stop-color="#0A4A45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCB6B"/>
+      <stop offset="1" stop-color="#FF8A5C"/>
+    </linearGradient>
+    <clipPath id="photo"><rect x="-215" y="-165" width="430" height="290" rx="20"/></clipPath>
+  </defs>
+  <!-- front card: polaroid with chat-bubble tail -->
+  
+  <g transform="translate(540 568) rotate(5)">
+    <path d="M -205 170 C -208 222 -232 252 -268 272 C -196 270 -146 246 -112 196 Z" fill="#FFFFFF"/>
+    <rect x="-245" y="-195" width="490" height="400" rx="40" fill="#FFFFFF"/>
+    <g clip-path="url(#photo)">
+      <rect x="-215" y="-165" width="430" height="290" fill="url(#sky)"/>
+      <circle cx="78" cy="-62" r="46" fill="#FFF4DA"/>
+      <path d="M -215 125 L -215 30 L -105 -55 L -15 25 L 60 -22 L 215 95 L 215 125 Z" fill="#33B8A4"/>
+      <path d="M -215 125 L -215 85 L -118 15 L 0 105 L 92 45 L 215 125 Z" fill="#0F6E66"/>
+    </g>
+  </g>
+</svg>

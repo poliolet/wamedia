@@ -1,0 +1,18 @@
+model/
+runtime/
+runs/
+images/
+*-output/
+*results*.json
+*labels*.json
+*frozen*.json
+*session*.json
+manifest.json
+*.log
+*.safetensors
+
+# Paired-run private artifacts, never source files.
+paired-reference.json
+comparison*.json
+comparison*.html
+integrity-*.json

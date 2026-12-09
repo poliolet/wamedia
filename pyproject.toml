@@ -1,0 +1,6 @@
+[project]
+name = "wamedia-synthetic-spike"
+version = "0.0.0"
+requires-python = ">=3.12"
+dependencies = []
+description = "Bounded synthetic S1 experiments; not a product engine"

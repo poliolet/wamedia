@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17A894"/>
+      <stop offset="1" stop-color="#0A4A45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCB6B"/>
+      <stop offset="1" stop-color="#FF8A5C"/>
+    </linearGradient>
+    <clipPath id="photo"><rect x="-215" y="-165" width="430" height="290" rx="20"/></clipPath>
+  </defs>
+  <!-- back card -->
+  
+  <g transform="translate(468 452) rotate(-10)">
+    <rect x="-225" y="-180" width="450" height="360" rx="38" fill="#FCE3BC"/>
+  </g>
+</svg>

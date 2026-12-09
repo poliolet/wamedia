@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.tools/
+.agent-runtime/
+.venv*/
+wheelhouse/
+evidence-private/
+fixtures/generated/
+
+# Execution results and local/private operational evidence never belong in Git.
+reports/
+results/
+diagnostics/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.db
+.DS_Store
+*.app/
+# Historical private acquisition/build observations remain local only.
+locks/pre-s2*.json
+locks/upstream-runtime-closure.json
