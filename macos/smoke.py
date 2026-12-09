@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import plistlib
 import signal
+import shutil
 import socket
 import sqlite3
 import subprocess
@@ -15,7 +16,7 @@ import tempfile
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'preview'))
-from confinement import spawn
+from confinement import profile
 from launcher import event,send
 from batch_launcher import lock_archive
 
@@ -23,7 +24,13 @@ from batch_launcher import lock_archive
 def main(bundle):
     os.umask(0o077)
     subprocess.run(['/usr/bin/codesign','--verify','--deep','--strict',str(bundle)],check=True)
-    runtime=bundle/'Contents/Resources/runtime'
+    resources=bundle/'Contents/Resources'
+    runtime=resources/'runtime'
+    config=json.loads((resources/'runtime-config.json').read_text())
+    python=resources/config['python_relative'] if config.get('mode')=='bundled' else Path(config['python'])
+    # The driver itself must use this interpreter so sandbox roots match it.
+    assert Path(sys.executable).resolve()==python.resolve(),'Run smoke.py with the bundle interpreter'
+
     spec=importlib.util.spec_from_file_location('fixture_recipe',ROOT/'tools/run_minimal_probe.py')
     recipe=importlib.util.module_from_spec(spec);spec.loader.exec_module(recipe)
     with tempfile.TemporaryDirectory(prefix='wamedia-native-smoke-',dir='/private/tmp') as folder,socket.socket() as server:
@@ -33,7 +40,24 @@ def main(bundle):
         (work/'oracle').mkdir();original=recipe.original_png();(work/'oracle/original.png').write_bytes(original)
         server.bind(('127.0.0.1',0));server.listen(4)
         password=(bytes(range(33,65))+b'fixture').decode()
-        generator=spawn(source,work,guard,[str(ROOT/'preview/fixture_worker.py')])
+        fixture=root/'fixture-code';(fixture/'preview').mkdir(parents=True);(fixture/'tools').mkdir()
+        for name in ('fixture_worker.py','worker.py','core.py'):
+            shutil.copyfile(ROOT/'preview'/name,fixture/'preview'/name)
+        for name in ('minimal_probe.py','discovery_probe.py'):
+            shutil.copyfile(ROOT/'tools'/name,fixture/'tools'/name)
+        shutil.copytree(runtime/'.tools/macos-deps',fixture/'.tools/macos-deps')
+        if config.get('mode')=='bundled':
+            check='''from pathlib import Path
+for candidate in ('/opt/homebrew/bin/python3','/usr/local/bin/python3','/usr/bin/python3'):
+ try:Path(candidate).read_bytes()
+ except (PermissionError,FileNotFoundError):pass
+ else:raise AssertionError('EXTERNAL_WORKER_RUNTIME_ACCESSIBLE')
+'''
+            subprocess.run(['/usr/bin/sandbox-exec','-p',profile(source,work,guard,code=fixture,deps=fixture/'.tools/macos-deps'),str(python),'-B','-I','-S','-c',check],check=True,capture_output=True)
+        generator=subprocess.Popen(['/usr/bin/sandbox-exec','-p',profile(source,work,guard,code=fixture,deps=fixture/'.tools/macos-deps'),
+                                    str(python),'-B','-I','-S',str(fixture/'preview/fixture_worker.py')],
+                                   stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,
+                                   env={'PATH':'/usr/bin:/bin','LANG':'en_US.UTF-8','TMPDIR':str(work/'tmp')})
         output,errors=generator.communicate(json.dumps(dict(source=str(source),work=str(work),guard=str(guard),outside=str(outside),port=server.getsockname()[1],password=password,wal=True,scenario='large-chat')).encode()+b'\n',timeout=180)
         assert generator.returncode==0 and not errors,(generator.returncode,errors)
         for name,encoded in json.loads(output)['fixture'].items():
@@ -44,7 +68,7 @@ def main(bundle):
         storage=root/'storage';archive=None;observed=[]
 
         def start(command):
-            p=subprocess.Popen([sys.executable,'-I','-S',str(runtime/'preview/gui_bridge.py'),str(storage)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+            p=subprocess.Popen([str(python),'-B','-I','-S',str(runtime/'preview/gui_bridge.py'),str(storage)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
             send(p,command);return p
 
         def execute(command,limit=0,stop=None,retry=False):

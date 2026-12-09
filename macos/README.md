@@ -2,7 +2,7 @@
 
 For everyday use, start with the **[complete user manual in Catalan](../docs/GUIA_USUARI.md)**. This file covers the native architecture, developer build and technical boundaries.
 
-The AppKit app connects the existing confined Python extraction worker and the shared PhotoKit comparison engine. Normal use requires no Terminal or operator. This is a local development build, not a redistributable release.
+The AppKit app connects the existing confined Python extraction worker and the shared PhotoKit comparison engine. Normal use requires no Terminal or operator. A [standalone 0.16 candidate](../docs/PORTABLE_BUILD.md) can include its own Python runtime; it is not yet a signed/notarized public release.
 
 ## Primary Photos workflow
 
@@ -27,7 +27,7 @@ Missing or excluded references remain explicit. A successful export of all avail
 
 ## Runtime and boundaries
 
-- The bundle includes reviewed Python modules, catalog migrations and pinned offline dependencies. It pins the already provisioned Python executable on the build Mac by SHA-256; it does not download or silently upgrade dependencies. This packaging is not portable to an unprovisioned Mac.
+- Portable builds (`--portable-inputs`) include a pinned Python runtime and extraction dependencies, resolved relative to the app with no host fallback. The legacy `--reviewed-runtime` build still pins an external build-machine executable and is not portable. Both verify integrity and perform no automatic runtime upgrades. See [portable build and acceptance](../docs/PORTABLE_BUILD.md).
 - The native app passes JSONL commands and the secret through a private stdin pipe to `preview/gui_bridge.py`. The broker validates worker sequence/run identifiers, limits message lengths and enforces inventory → plan → confirmation states.
 - The existing extraction worker still runs under the deny-by-default macOS confinement profile, with source reads, writes only inside the selected output archive, network-denial canaries, per-file verification and an inherited exclusive archive lease. No backup/crypto dependency is imported into the GUI broker.
 - On EOF, pause or termination, the broker terminates/reaps the confined worker before cleaning scratch and releasing the lease. An abrupt OS failure can still leave private scratch until resumption. Core dumps are disabled in the app, broker and worker.
@@ -47,9 +47,9 @@ python3 -m unittest discover -s tests -p 'test_photos_compare.py' -v
 /private/tmp/Wamedia.app/Contents/MacOS/Wamedia --ui-smoke /private/tmp/wamedia-ui.png
 ```
 
-The build refuses an existing destination, runs a disposable broker startup and verifies the ad-hoc signature afterwards. Python bytecode caching is disabled before loading bundled modules so runtime use cannot add files to sealed resources. The broker integration fixture checks encrypted inventory/export, pause/EOF, protocol rejection, wrong passwords, resumption/deduplication, failed-reference retry, read-only comparison preparation, altered-output rejection and the signature after runtime use. The UI smoke mode exercises controls and review filters with invented PNG illustrations, validates real thumbnail rendering and safe path rejection, and produces local screenshots; it does not access backups or Photos. The optional `--check-saved-review /private/tmp/ui-state.json` diagnostic only loads saved archive/report metadata and records aggregate UI state, leaving the app open without starting extraction or a Photos scan.
+The build refuses an existing destination, runs a disposable broker startup and verifies the ad-hoc signature afterwards. Python bytecode caching is disabled at interpreter startup with `-B`, before loading bundled modules so runtime use cannot add files to sealed resources. The broker integration fixture checks encrypted inventory/export, pause/EOF, protocol rejection, wrong passwords, resumption/deduplication, failed-reference retry, read-only comparison preparation, altered-output rejection and the signature after runtime use. The UI smoke mode exercises controls and review filters with invented PNG illustrations, validates real thumbnail rendering and safe path rejection, and produces local screenshots; it does not access backups or Photos. The optional `--check-saved-review /private/tmp/ui-state.json` diagnostic only loads saved archive/report metadata and records aggregate UI state, leaving the app open without starting extraction or a Photos scan.
 
-Store build/test execution results and screenshots outside Git. Distribution still requires packaging the runtime, bundled dependency-license review, supported-system testing, developer signing/notarization and an update policy. Apache-2.0 is adopted for the project. See the [distribution and localization milestones](../docs/DISTRIBUTION.md). Ad-hoc signing here is only for local execution.
+Store build/test execution results and screenshots outside Git. Distribution still requires clean-machine qualification of the portable runtime, bundled dependency-license review for each release, supported-system testing, developer signing/notarization and an update policy. Apache-2.0 is adopted for the project. See the [distribution and localization milestones](../docs/DISTRIBUTION.md). Ad-hoc signing here is only for local execution.
 
 ## Select and preserve
 

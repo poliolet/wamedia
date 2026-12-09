@@ -1,6 +1,6 @@
 # First downloadable macOS release
 
-Status: implementation plan. The current source has a native GUI, but the development build is not yet a portable download. Apache-2.0 is adopted; see [licensing](LICENSING.md).
+Status: implementation plan with a [0.16 portable local candidate](PORTABLE_BUILD.md). A signed/notarized public download and clean-machine qualification remain pending. Apache-2.0 is adopted; see [licensing](LICENSING.md).
 
 ## User experience to deliver
 
@@ -12,9 +12,9 @@ Status: implementation plan. The current source has a native GUI, but the develo
 
 No Terminal, Homebrew, Python installation or developer tools should be needed on the receiving Mac. There is no WhatsApp deletion in this release. Optional AI must not be required for extraction, comparison or preservation.
 
-## Existing blockers in the development build
+## Baseline blockers and progress
 
-- `macos/build.py` records the build machine's `sys.executable` in runtime-config.json and hashes that external executable. Copying the current .app does not supply an independent interpreter.
+- The legacy `--reviewed-runtime` mode records the build machine's `sys.executable`. The new `--portable-inputs` mode bundles a pinned interpreter and resolves it relative to the app; see its acceptance scope above.
 - It compiles for the build machine's architecture and uses ad-hoc signing. A macOS 13 deployment target is not evidence that every workflow and bundled dependency is tested on macOS 13 or Intel.
 - Python/native libraries need a complete, pinned, relocatable runtime inventory, license notices and signing treatment.
 - `Bridge.start` uses the configured absolute interpreter path. Confinement profiles contain development paths. These must support the shipped layout without expanding access to personal data or permitting extraction networking.

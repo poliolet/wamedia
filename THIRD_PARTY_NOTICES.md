@@ -18,7 +18,7 @@ Unmodified upstream notice files from these pinned distributions are retained in
 
 ## Python and platform frameworks
 
-The development packager uses an already reviewed local Python runtime and Apple system frameworks. It does not supply a standalone universal Python installer. If a release bundles Python or native dependencies, include the notices and satisfy the terms of that exact distribution. Apple SDK/system framework permissions, signing and App Store distribution are separate from the project source license.
+The legacy development packager uses an already reviewed local Python runtime and Apple system frameworks. The portable candidate packages the pinned python-build-standalone distribution declared in `locks/macos-portable-python.json`, preserving its runtime notices from the matching full distribution in the generated app. Python and the libraries linked into that exact runtime retain their upstream terms; Apache-2.0 does not replace them. The source repository contains no interpreter archive. Neither build supplies a standalone universal Python installer. If a release bundles Python or native dependencies, include the notices and satisfy the terms of that exact distribution. Apple SDK/system framework permissions, signing and App Store distribution are separate from the project source license.
 
 ## Optional AI experiments
 

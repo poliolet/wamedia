@@ -26,6 +26,16 @@ def runtime_check():
             raise RuntimeError('INSTALLED_FILE_CHANGED')
     if hashlib.sha256(Path(sys.executable).resolve().read_bytes()).hexdigest()!=lock['python_sha256']:
         raise RuntimeError('PYTHON_CHANGED')
+    if 'python_files' in lock:
+        home=ROOT.parent/'python'
+        for relative,digest in lock['python_files'].items():
+            path=home/relative
+            if path.is_symlink() or not path.resolve().is_relative_to(home.resolve()) or hashlib.sha256(path.read_bytes()).hexdigest()!=digest:
+                raise RuntimeError('BUNDLED_PYTHON_CHANGED')
+        for relative,target in lock['python_links'].items():
+            path=home/relative
+            if not path.is_symlink() or os.readlink(path)!=target or not path.resolve().is_relative_to(home.resolve()):
+                raise RuntimeError('BUNDLED_PYTHON_CHANGED')
 
 def source_picker():
     script='POSIX path of (choose folder with prompt "Select one completed encrypted Finder backup folder (contains Manifest.db).")'

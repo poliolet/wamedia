@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "python_version": "3.14.11",
+  "architecture": "arm64",
+  "python_executable": "bin/python3.14",
+  "release": "20261208",
+  "upstream": "https://github.com/astral-sh/python-build-standalone",
+  "install": {
+    "filename": "cpython-3.14.11+20261208-aarch64-apple-darwin-install_only.tar.gz",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-aarch64-apple-darwin-install_only.tar.gz",
+    "sha256": "0833946de9b63740c246914fefeb32c2b9a1e990fee1d14ebb32bc2434b6d45c"
+  },
+  "notices": {
+    "filename": "cpython-3.14.11+20261208-aarch64-apple-darwin-pgo+lto-full.tar.zst",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.14.11%2B20261208-aarch64-apple-darwin-pgo%2Blto-full.tar.zst",
+    "sha256": "367089a002417deed560f2d2164bdf60d4d71fd34b1f5be927d0b8ae2eb29e0b"
+  }
+}

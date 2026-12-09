@@ -10,10 +10,7 @@ final class Bridge {
     private var stopRequested = false
     func start(_ command: [String: Any], storage: URL, event: @escaping ([String: Any]) -> Void, finished: @escaping (Int32) -> Void) throws {
         let resources = Bundle.main.resourceURL!
-        let config = try JSONSerialization.jsonObject(with: Data(contentsOf: resources.appendingPathComponent("runtime-config.json"))) as! [String: String]
-        process.executableURL = URL(fileURLWithPath: config["python"]!)
-        process.arguments = ["-B", "-I", "-S", resources.appendingPathComponent("runtime/preview/gui_bridge.py").path, storage.path]
-        process.environment = ["PATH": "/usr/bin:/bin:/opt/homebrew/bin", "LANG": "en_US.UTF-8"]
+        try configureRuntimeProcess(process, resources: resources, storage: storage)
         let output = Pipe(), errors = Pipe()
         process.standardInput = input; process.standardOutput = output; process.standardError = errors
         try process.run()
@@ -627,6 +624,10 @@ final class AppController: NSObject, NSApplicationDelegate, NSSearchFieldDelegat
     static func main() {
         var coreLimit = rlimit(rlim_cur:0,rlim_max:0); _ = setrlimit(RLIMIT_CORE,&coreLimit)
         signal(SIGPIPE,SIG_IGN)
+        if let index=CommandLine.arguments.firstIndex(of:"--runtime-smoke"),CommandLine.arguments.count>index+1 {
+            do { try runtimeSmoke(output:URL(fileURLWithPath:CommandLine.arguments[index+1])); exit(0) }
+            catch { let failure=error as NSError; fputs("RUNTIME_SMOKE_FAILED \(failure.domain) \(failure.code)\n",stderr); exit(1) }
+        }
         let app = NSApplication.shared; let controller = AppController(); app.delegate = controller
         app.setActivationPolicy(.regular); app.run()
     }
