@@ -133,7 +133,7 @@ final class AppController: NSObject, NSApplicationDelegate, NSSearchFieldDelegat
     var languageFrame: NSRect?
     var languageReport: URL?
     var languageShowsExtraction = false
-    var languageButton: NSButton!
+    var settingsButton: NSButton!
 
     func button(_ title: String, _ action: Selector) -> NSButton {
         let b = NSButton(title: title, target: self, action: action); b.bezelStyle = .rounded; return b
@@ -153,7 +153,7 @@ final class AppController: NSObject, NSApplicationDelegate, NSSearchFieldDelegat
         smoke = CommandLine.arguments.contains("--ui-smoke")
         let menu = NSMenu(); let main = NSMenuItem(); menu.addItem(main); let appMenu = NSMenu()
         appMenu.addItem(withTitle: L("Eixir de Wamedia"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
-        appMenu.insertItem(withTitle:"Idioma / Language…", action:#selector(chooseLanguage), keyEquivalent:",", at:0)
+        appMenu.insertItem(withTitle:L("Configuració…"), action:#selector(showSettings), keyEquivalent:",", at:0)
         appMenu.items.first?.target = self
         main.submenu = appMenu
         let editItem = NSMenuItem(); let edit = NSMenu(title:L("Editar")); editItem.submenu = edit; menu.addItem(editItem)
@@ -169,7 +169,7 @@ final class AppController: NSObject, NSApplicationDelegate, NSSearchFieldDelegat
         reload()
     }
     func buildUI() {
-        languageButton = button(L("Idioma de l’app"), #selector(chooseLanguage))
+        settingsButton = button(L("Configuració"), #selector(showSettings))
         tabs.tabViewType = .noTabsNoBorder
         chooseButton = button(L("Triar còpia de Finder…"), #selector(chooseSource))
         inventoryButton = button(L("Llegir còpia / reprendre"), #selector(startExtraction))
@@ -203,7 +203,7 @@ final class AppController: NSObject, NSApplicationDelegate, NSSearchFieldDelegat
         refreshControls()
     }
     func refreshControls() {
-        languageButton.isEnabled = !busy && !aiBusy; archivePicker.isEnabled = !busy; refreshButton.isEnabled = !busy; chooseButton.isEnabled = !busy
+        settingsButton.isEnabled = !busy && !aiBusy; archivePicker.isEnabled = !busy; refreshButton.isEnabled = !busy; chooseButton.isEnabled = !busy
         password.isEnabled = !busy; inventoryButton.isEnabled = !busy && source != nil
         planButton.isEnabled = phase == "CHOOSE_BATCH"; mode.isEnabled = phase == "CHOOSE_BATCH"
         exportButton.isEnabled = phase == "CONFIRM_EXPORT"

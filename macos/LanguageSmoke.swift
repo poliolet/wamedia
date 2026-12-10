@@ -8,6 +8,22 @@ extension AppController {
         let values = ["ca","es","en","ca"]
         let expected = values[languageSmokeStage]
         precondition(L10n.language == expected)
+        let preferencesBefore = L10n.preference
+        let cancelled = SettingsWindow()
+        precondition(NSApp.mainMenu?.items.first?.submenu?.items.first?.title == L("Configuració…"))
+        precondition(NSApp.mainMenu?.items.first?.submenu?.items.first?.keyEquivalent == ",")
+        let cancelTimer = Timer(timeInterval:0.1,repeats:false) { _ in
+            if let i=CommandLine.arguments.firstIndex(of:"--language-window-smoke"),CommandLine.arguments.count>i+1,
+               let view = cancelled.window.contentView, let bitmap = view.bitmapImageRepForCachingDisplay(in:view.bounds) {
+                view.layoutSubtreeIfNeeded(); view.cacheDisplay(in:view.bounds,to:bitmap)
+                if let data=bitmap.representation(using:.png,properties:[:]) {
+                    try? data.write(to:URL(fileURLWithPath:CommandLine.arguments[i+1]+"-settings-"+expected+".png"))
+                }
+            }
+            cancelled.language.selectItem(at:3); cancelled.cancel()
+        }
+        RunLoop.main.add(cancelTimer,forMode:.modalPanel)
+        precondition(cancelled.run() == nil && L10n.preference == preferencesBefore)
         precondition(compareButton.title == L("Comparar amb Fotos"))
         let source: [[String:Any]] = [
             ["relative":"invented-one.png","size":3,"sha256":"aaa","kind":"png","asset":"aaa:3","decision":"keep","keep":true,"photos_receipt_state":"verified_import"],
@@ -30,10 +46,16 @@ extension AppController {
             }
             languageSmokeStage += 1
             if languageSmokeStage < values.count {
-                precondition(self.applyLanguage(values[languageSmokeStage]))
+                let settings = SettingsWindow()
+                let applyTimer = Timer(timeInterval:0.1,repeats:false) { _ in
+                    settings.language.selectItem(at:settings.options.firstIndex(of:values[languageSmokeStage])!)
+                    settings.apply()
+                }
+                RunLoop.main.add(applyTimer,forMode:.modalPanel)
+                precondition(self.applyLanguage(settings.run()!))
             } else {
                 precondition(L10n.preferences.string(forKey:L10n.preferenceKey) == "ca")
-                print("Language switching ca-es-en-ca, busy guards, selection filter and receipt identity passed with invented data.")
+                print("Settings Apply/Cancel, language switching ca-es-en-ca, busy guards, selection filter and receipt identity passed with invented data.")
                 NSApp.terminate(nil)
             }
         }

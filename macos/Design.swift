@@ -240,16 +240,16 @@ final class StepCard: NSBox {
 // MARK: Window assembly
 
 extension NSToolbarItem.Identifier {
-    static let archive = Self("archive"), refresh = Self("refresh"), folder = Self("folder"), search = Self("search"), compare = Self("compare"), language = Self("language")
+    static let archive = Self("archive"), refresh = Self("refresh"), folder = Self("folder"), search = Self("search"), compare = Self("compare"), settings = Self("settings")
 }
 
 extension AppController: NSToolbarDelegate {
     func toolbarDefaultItemIdentifiers(_ toolbar: NSToolbar) -> [NSToolbarItem.Identifier] {
-        [.sidebarTrackingSeparator,.archive,.refresh,.folder,.flexibleSpace,.search,.compare,.language]
+        [.sidebarTrackingSeparator,.archive,.refresh,.folder,.flexibleSpace,.search,.compare,.settings]
     }
     func toolbarAllowedItemIdentifiers(_ toolbar: NSToolbar) -> [NSToolbarItem.Identifier] { toolbarDefaultItemIdentifiers(toolbar) }
     func toolbar(_ toolbar: NSToolbar, itemForItemIdentifier id: NSToolbarItem.Identifier, willBeInsertedIntoToolbar flag: Bool) -> NSToolbarItem? {
-        let views: [NSToolbarItem.Identifier:(NSView,String)] = [.archive:(archivePicker,L("Arxiu")),.refresh:(refreshButton,L("Actualitzar")),.folder:(finderButton,L("Carpeta d’arxiu")),.search:(search,L("Cerca")),.compare:(compareButton,L("Comparar amb Fotos")),.language:(languageButton,L("Idioma de l’app"))]
+        let views: [NSToolbarItem.Identifier:(NSView,String)] = [.archive:(archivePicker,L("Arxiu")),.refresh:(refreshButton,L("Actualitzar")),.folder:(finderButton,L("Carpeta d’arxiu")),.search:(search,L("Cerca")),.compare:(compareButton,L("Comparar amb Fotos")),.settings:(settingsButton,L("Configuració"))]
         guard let (view,label) = views[id] else { return nil }
         let item = NSToolbarItem(itemIdentifier:id); item.view = view; item.label = label; item.paletteLabel = label; item.toolTip = label
         return item
@@ -262,7 +262,7 @@ extension AppController: NSToolbarDelegate {
     }
 
     func assembleWindow() {
-        toolbarButton(languageButton,symbolName:"globe"); toolbarButton(refreshButton,symbolName:"arrow.clockwise"); toolbarButton(finderButton,symbolName:"folder")
+        toolbarButton(settingsButton,symbolName:"gearshape"); toolbarButton(refreshButton,symbolName:"arrow.clockwise"); toolbarButton(finderButton,symbolName:"folder")
         compareButton.bezelColor = wamediaJade; compareButton.image = symbol("photo.on.rectangle.angled",size:12,color:.white); compareButton.imagePosition = .imageLeading
         compareButton.contentTintColor = .white
         savePhotosButton.bezelColor = wamediaAmber

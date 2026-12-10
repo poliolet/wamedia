@@ -1,23 +1,15 @@
 import AppKit
 
 extension AppController {
-    @objc func chooseLanguage() {
+    @objc func showSettings() {
+        guard NSApp.modalWindow == nil else { return }
         guard !busy && !aiBusy && window.attachedSheet == nil && fastReview?.window.isVisible != true && duplicateReview?.window.isVisible != true && gallery.previewWindow?.isVisible != true else {
-            let alert = NSAlert(); alert.messageText = L("Canviar l’idioma")
+            let alert = NSAlert(); alert.messageText = L("Configuració")
             alert.informativeText = L("Acaba o pausa l’operació i tanca els visors abans de canviar l’idioma. Les decisions es mantenen guardades.")
             alert.addButton(withTitle:L("Entés")); alert.runModal(); return
         }
-        let alert = NSAlert(); alert.messageText = L("Idioma de l’app")
-        alert.informativeText = L("Tria l’idioma. La finestra s’actualitzarà ara, sense canviar les seleccions ni els comprovants. Els diàlegs de macOS poden seguir l’idioma del sistema.")
-        let picker = NSPopUpButton(frame:NSRect(x:0,y:0,width:300,height:28),pullsDown:false)
-        let options = ["system","ca","es","en"]
-        picker.addItems(withTitles:[L("Idioma del sistema"),"Català","Español","English"])
-        picker.selectItem(at:options.firstIndex(of:L10n.preference) ?? 0)
-        picker.setAccessibilityLabel(L("Idioma de l’app"))
-        alert.accessoryView = picker
-        alert.addButton(withTitle:L("Aplicar idioma")); alert.addButton(withTitle:L("Cancel·lar"))
-        guard alert.runModal() == .alertFirstButtonReturn else { return }
-        _ = applyLanguage(options[picker.indexOfSelectedItem])
+        let settings = SettingsWindow()
+        if let choice = settings.run() { _ = applyLanguage(choice) }
     }
     @discardableResult func applyLanguage(_ choice: String) -> Bool {
         guard ["system","ca","es","en"].contains(choice), choice != L10n.preference,

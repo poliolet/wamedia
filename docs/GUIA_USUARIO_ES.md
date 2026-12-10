@@ -1,10 +1,10 @@
 # Wamedia: conserva tus recuerdos de WhatsApp
 
-Wamedia extrae fotos, vídeos y GIF disponibles en una copia cifrada de Finder, te ayuda a elegir qué conservar y guarda copias verificadas en Fotos de Apple o en una carpeta. **No borra nada de WhatsApp.** La versión 0.17 es un candidato local de desarrollo, todavía sin firma Developer ID ni notarización para distribución pública.
+Wamedia extrae fotos, vídeos y GIF disponibles en una copia cifrada de Finder, te ayuda a elegir qué conservar y guarda copias verificadas en Fotos de Apple o en una carpeta. **No borra nada de WhatsApp.** La versión 0.18 es un candidato local de desarrollo, todavía sin firma Developer ID ni notarización para distribución pública.
 
 ## Elegir el idioma
 
-Pulsa el globo o **Wamedia → Idioma / Language…**, elige **Español** y aplica cuando no haya operaciones ni visores de revisión activos. Se recuerda la elección. Las decisiones, grupos, progreso y comprobantes siguen guardados. Los diálogos de permisos de macOS pueden usar el idioma del sistema.
+Pulsa el engranaje o **Wamedia → Configuración…**, elige **Español** y aplica cuando no haya operaciones ni visores de revisión activos. Se recuerda la elección. Las decisiones, grupos, progreso y comprobantes siguen guardados. Los diálogos de permisos de macOS pueden usar el idioma del sistema.
 
 ## Extraer o reanudar
 

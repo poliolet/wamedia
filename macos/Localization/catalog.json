@@ -2014,5 +2014,25 @@
     "ca": "Estat desconegut",
     "es": "Estado desconocido",
     "en": "Unknown status"
+  },
+  "Configuració": {
+    "ca": "Configuració",
+    "es": "Configuración",
+    "en": "Settings"
+  },
+  "Configuració…": {
+    "ca": "Configuració…",
+    "es": "Configuración…",
+    "en": "Settings…"
+  },
+  "General": {
+    "ca": "General",
+    "es": "General",
+    "en": "General"
+  },
+  "Aplicar": {
+    "ca": "Aplicar",
+    "es": "Aplicar",
+    "en": "Apply"
   }
 }

@@ -1,6 +1,6 @@
 # First downloadable macOS release
 
-Status: implementation plan with a [0.17 portable, localized local candidate](PORTABLE_BUILD.md). A signed/notarized public download and clean-machine qualification remain pending. Apache-2.0 is adopted; see [licensing](LICENSING.md).
+Status: implementation plan with a [0.18 portable, localized local candidate](PORTABLE_BUILD.md). A signed/notarized public download and clean-machine qualification remain pending. Apache-2.0 is adopted; see [licensing](LICENSING.md).
 
 ## User experience to deliver
 

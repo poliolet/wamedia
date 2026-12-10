@@ -4,7 +4,7 @@ A local-first WhatsApp media archiver for macOS, in development, with a native i
 
 ## Languages and user guides
 
-Wamedia 0.17 supports **Català, Español and English**, with a persistent globe/menu selector. [Language behavior](docs/LOCALIZATION.md) · [English guide](docs/USER_GUIDE_EN.md) · [Guía en español](docs/GUIA_USUARIO_ES.md). The localized standalone candidate remains a local development build, not a notarized public release.
+Wamedia 0.18 supports **Català, Español and English**, with a persistent language selector in Settings. [Language behavior](docs/LOCALIZATION.md) · [English guide](docs/USER_GUIDE_EN.md) · [Guía en español](docs/GUIA_USUARIO_ES.md). The localized standalone candidate remains a local development build, not a notarized public release.
 
 ## Com usar Wamedia
 
@@ -22,7 +22,7 @@ El recorregut és **extraure → comparar amb Fotos → triar → guardar i veri
 - [Comprovants i preparació de la neteja de l’iPhone](docs/GUIA_USUARI.md#espai)
 - [Problemes habituals](docs/GUIA_USUARI.md#problemes)
 
-La guia correspon a la versió local de desenvolupament 0.17. No hi ha un instal·lador públic universal; [compilar per a desenvolupament](macos/README.md#offline-developer-build-and-tests) requereix un entorn revisat.
+La guia correspon a la versió local de desenvolupament 0.18. No hi ha un instal·lador públic universal; [compilar per a desenvolupament](macos/README.md#offline-developer-build-and-tests) requereix un entorn revisat.
 
 ## Current implementation
 

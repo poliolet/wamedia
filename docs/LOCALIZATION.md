@@ -1,6 +1,8 @@
-# Languages in Wamedia 0.17
+# Languages in Wamedia 0.18
 
-Use the **globe button** in the toolbar or **Wamedia → Idioma / Language…** (⌘,) to choose **System language**, **Català**, **Español** or **English**. The choice is remembered across launches. System language uses the first supported language in the macOS preference list, with English as fallback.
+Use the **gear button** in the toolbar or **Wamedia → Settings…** (⌘,) to choose **System language**, **Català**, **Español** or **English**. The choice is remembered across launches. System language uses the first supported language in the macOS preference list, with English as fallback.
+
+Settings has a General section containing the language preference. **Apply** commits the selection; **Cancel**, Escape or closing the window leaves it unchanged. The gear button opens the same settings window as the menu.
 
 Applying a language refreshes the main window immediately. Finish or pause active operations and close quick-review, duplicate-review and preview windows first. The selector does not interrupt work, restart extraction, change a decision, import media or delete anything. The current archive, saved comparison, filter and search are restored; saved review queues and receipts retain their original identities. Resume quick review with **Continue**.
 
